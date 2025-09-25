@@ -1,0 +1,1959 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffba2e68369, pid=10024, tid=3876
+#
+# JRE version: OpenJDK Runtime Environment Temurin-21.0.8+9 (21.0.8+9) (build 21.0.8+9-LTS)
+# Java VM: OpenJDK 64-Bit Server VM Temurin-21.0.8+9 (21.0.8+9-LTS, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, parallel gc, windows-amd64)
+# Problematic frame:
+# V  [jvm.dll+0x3c8369]
+#
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+# If you would like to submit a bug report, please visit:
+#   https://github.com/adoptium/adoptium-support/issues
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: --add-modules=ALL-SYSTEM --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/sun.nio.fs=ALL-UNNAMED -Declipse.application=org.eclipse.jdt.ls.core.id1 -Dosgi.bundles.defaultStartLevel=4 -Declipse.product=org.eclipse.jdt.ls.core.product -Djava.import.generatesMetadataFilesAtProjectRoot=false -DDetectVMInstallationsJob.disabled=true -Dfile.encoding=utf8 -XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx2G -Xms100m -Xlog:disable -javaagent:c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\lombok\lombok-1.18.39-4050.jar -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=c:\Users\aarri\AppData\Roaming\Code\User\workspaceStorage\99496e91c951d8c530cf0bc9e6749414\redhat.java -Daether.dependencyCollector.impl=bf c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\server\plugins\org.eclipse.equinox.launcher_1.7.0.v20250519-0528.jar -configuration c:\Users\aarri\AppData\Roaming\Code\User\globalStorage\redhat.java\1.45.0\config_win -data c:\Users\aarri\AppData\Roaming\Code\User\workspaceStorage\99496e91c951d8c530cf0bc9e6749414\redhat.java\jdt_ws --pipe=\\.\pipe\lsp-bf4d31ea205f024573d6610ad6e785ad-sock
+
+Host: AMD Ryzen 5 5500                               , 12 cores, 15G,  Windows 11 , 64 bit Build 26100 (10.0.26100.5074)
+Time: Wed Sep 17 21:56:49 2025 Hora est. Pacífico, Sudamérica elapsed time: 1383.002434 seconds (0d 0h 23m 3s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000001a4146ad540):  JavaThread "C1 CompilerThread0" daemon [_thread_in_vm, id=3876, stack(0x0000009ec8f00000,0x0000009ec9000000) (1024K)]
+
+
+Current CompileTask:
+C1:1383002 23118       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7af588::<init> (10 bytes)
+
+Stack: [0x0000009ec8f00000,0x0000009ec9000000],  sp=0x0000009ec8ffe4e0,  free space=1017k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x3c8369]
+V  [jvm.dll+0x71b0b5]
+V  [jvm.dll+0x1e972c]
+V  [jvm.dll+0x1e94e0]
+V  [jvm.dll+0x1ecac6]
+V  [jvm.dll+0x1e9341]
+V  [jvm.dll+0x1e9229]
+V  [jvm.dll+0x204615]
+V  [jvm.dll+0x15947a]
+V  [jvm.dll+0x16067a]
+V  [jvm.dll+0x15eca5]
+V  [jvm.dll+0x158bd7]
+V  [jvm.dll+0x168426]
+V  [jvm.dll+0x154030]
+V  [jvm.dll+0x1543b3]
+V  [jvm.dll+0x154684]
+V  [jvm.dll+0x153ab6]
+V  [jvm.dll+0x15588d]
+V  [jvm.dll+0x257d4d]
+V  [jvm.dll+0x2562ea]
+V  [jvm.dll+0x3f2d16]
+V  [jvm.dll+0x857e6b]
+V  [jvm.dll+0x6d0b0d]
+C  [ucrtbase.dll+0x37b0]
+C  [KERNEL32.DLL+0x2e8d7]
+C  [ntdll.dll+0x8d9c]
+
+
+siginfo: EXCEPTION_ACCESS_VIOLATION (0xc0000005), reading address 0xffffffffffffffff
+
+
+Registers:
+RAX=0x000081a474ea7b20, RBX=0x000001a42c7af588, RCX=0x000001a42c7af588, RDX=0x000001a42b097380
+RSP=0x0000009ec8ffe4e0, RBP=0x0000009ec8fff5b0, RSI=0x0000000000000001, RDI=0x000001a42c7af588
+R8 =0x000001a476d10301, R9 =0x000001a475662220, R10=0x0000000000000004, R11=0x0000009ec8ffe510
+R12=0x0000000000000020, R13=0x00000000000000b5, R14=0x0000009ec8ffe620, R15=0x0000009ec8ffe6a8
+RIP=0x00007ffba2e68369, EFLAGS=0x0000000000010202
+
+XMM[0]=0x0000000000000000 0x0000000000000000
+XMM[1]=0x0000000000000000 0x0000009ec8ffe501
+XMM[2]=0x0000000000000000 0x3fc999999999999a
+XMM[3]=0x0000000000000000 0x0000000000000000
+XMM[4]=0x0000000000000000 0x0000000000000000
+XMM[5]=0x0000000000000000 0x0000000000000000
+XMM[6]=0x0000000000000000 0x0000000000000000
+XMM[7]=0x0000000000000000 0x0000000000000000
+XMM[8]=0x0000000000000000 0x0000000000000000
+XMM[9]=0x0000000000000000 0x0000000000000000
+XMM[10]=0x0000000000000000 0x0000000000000000
+XMM[11]=0x0000000000000000 0x0000000000000000
+XMM[12]=0x0000000000000000 0x0000000000000000
+XMM[13]=0x0000000000000000 0x0000000000000000
+XMM[14]=0x0000000000000000 0x0000000000000000
+XMM[15]=0x0000000000000000 0x0000000000000000
+  MXCSR=0x00001fa0
+
+
+Register to memory mapping:
+
+RAX=0x000081a474ea7b20 is an unknown value
+RBX=0x000001a42c7af588 is a pointer to class: 
+org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7af588 {0x000001a42c7af590}
+ - instance size:     2
+ - klass size:        71
+ - access:            final synchronized synthetic 
+ - flags:             rewritten has_nonstatic_fields should_verify_class has_nonstatic_concrete_methods has_miranda_methods has_resolved_methods 
+ - state:             fully_initialized
+ - name:              'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions$$Lambda+0x000001a42c7af588'
+ - super:             'java/lang/Object'
+ - sub:               
+ - arrays:            null
+ - methods:           Array<T>(0x000001a472c10168)
+ - method ordering:   Array<T>(0x000001a42ba81838)
+ - default_methods:   Array<T>(0x000001a472c102e0)
+ - default vtable indices:   Array<T>(0x000001a472c102f0)
+ - local interfaces:  Array<T>(0x000001a472c10158)
+ - trans. interfaces: Array<T>(0x000001a472c10158)
+ - secondary supers: Array<T>(0x000001a472c10158)
+ - hash_slot:         12
+ - bitmap:            0x0000000800000000
+ - constants:         constant pool [28] {0x000001a472c10008} for 'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions$$Lambda+0x000001a42c7af588' cache=0x000001a472c10300
+ - class loader data:  loader data: 0x000001a4735ef6d0 for instance a 'org/eclipse/osgi/internal/loader/EquinoxClassLoader'{0x000000008059a420}
+ - inner classes:     Array<T>(0x000001a42b6115b8)
+ - nest members:     Array<T>(0x000001a42b6115b8)
+ - permitted subclasses:     Array<T>(0x000001a42b6115b8)
+ - java mirror:       a 'java/lang/Class'{0x000000008514cd00} = 'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions$$Lambda+0x000001a42c7af588'
+ - vtable length      6  (start addr: 0x000001a42c7af758)
+ - itable length      6 (start addr: 0x000001a42c7af788)
+ - ---- static fields (0 words):
+ - ---- non-static fields (1 words):
+ - private final 'arg$1' 'Lorg/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions;' @12 
+ - non-static oop maps: 12-12 
+RCX=0x000001a42c7af588 is a pointer to class: 
+org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7af588 {0x000001a42c7af590}
+ - instance size:     2
+ - klass size:        71
+ - access:            final synchronized synthetic 
+ - flags:             rewritten has_nonstatic_fields should_verify_class has_nonstatic_concrete_methods has_miranda_methods has_resolved_methods 
+ - state:             fully_initialized
+ - name:              'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions$$Lambda+0x000001a42c7af588'
+ - super:             'java/lang/Object'
+ - sub:               
+ - arrays:            null
+ - methods:           Array<T>(0x000001a472c10168)
+ - method ordering:   Array<T>(0x000001a42ba81838)
+ - default_methods:   Array<T>(0x000001a472c102e0)
+ - default vtable indices:   Array<T>(0x000001a472c102f0)
+ - local interfaces:  Array<T>(0x000001a472c10158)
+ - trans. interfaces: Array<T>(0x000001a472c10158)
+ - secondary supers: Array<T>(0x000001a472c10158)
+ - hash_slot:         12
+ - bitmap:            0x0000000800000000
+ - constants:         constant pool [28] {0x000001a472c10008} for 'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions$$Lambda+0x000001a42c7af588' cache=0x000001a472c10300
+ - class loader data:  loader data: 0x000001a4735ef6d0 for instance a 'org/eclipse/osgi/internal/loader/EquinoxClassLoader'{0x000000008059a420}
+ - inner classes:     Array<T>(0x000001a42b6115b8)
+ - nest members:     Array<T>(0x000001a42b6115b8)
+ - permitted subclasses:     Array<T>(0x000001a42b6115b8)
+ - java mirror:       a 'java/lang/Class'{0x000000008514cd00} = 'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions$$Lambda+0x000001a42c7af588'
+ - vtable length      6  (start addr: 0x000001a42c7af758)
+ - itable length      6 (start addr: 0x000001a42c7af788)
+ - ---- static fields (0 words):
+ - ---- non-static fields (1 words):
+ - private final 'arg$1' 'Lorg/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions;' @12 
+ - non-static oop maps: 12-12 
+RDX=0x000001a42b097380 is a pointer to class: 
+jdk.internal.reflect.MagicAccessorImpl {0x000001a42b097388}
+ - instance size:     2
+ - klass size:        65
+ - access:            synchronized 
+ - flags:             rewritten is_shared_boot_class has_vanilla_constructor 
+ - state:             fully_initialized
+ - name:              'jdk/internal/reflect/MagicAccessorImpl'
+ - super:             'java/lang/Object'
+ - sub:               'jdk/internal/reflect/FieldAccessorImpl'   'jdk/internal/reflect/ConstructorAccessorImpl'   'jdk/internal/reflect/MethodAccessorImpl'   
+ - arrays:            null
+ - methods:           Array<T>(0x000001a42b6e9480)
+ - method ordering:   Array<T>(0x000001a42b6e94d0)
+ - local interfaces:  Array<T>(0x000001a42b611630)
+ - trans. interfaces: Array<T>(0x000001a42b611630)
+ - secondary supers: Array<T>(0x000001a42b611180)
+ - hash_slot:         23
+ - bitmap:            0x0000000000000000
+ - constants:         constant pool [16] {0x000001a42b6e93c0} for 'jdk/internal/reflect/MagicAccessorImpl' cache=0x000001a42b0975a0
+ - class loader data:  loader data: 0x000001a41213d9c0 of 'bootstrap'
+ - inner classes:     Array<T>(0x000001a42b6115b8)
+ - nest members:     Array<T>(0x000001a42b6115b8)
+ - permitted subclasses:     Array<T>(0x000001a42b6115b8)
+ - java mirror:       a 'java/lang/Class'{0x000000008026d0c0} = 'jdk/internal/reflect/MagicAccessorImpl'
+ - vtable length      5  (start addr: 0x000001a42b097550)
+ - itable length      2 (start addr: 0x000001a42b097578)
+ - ---- static fields (0 words):
+ - ---- non-static fields (0 words):
+ - non-static oop maps: 
+RSP=0x0000009ec8ffe4e0 is pointing into the stack for thread: 0x000001a4146ad540
+RBP=0x0000009ec8fff5b0 is pointing into the stack for thread: 0x000001a4146ad540
+RSI=0x0000000000000001 is an unknown value
+RDI=0x000001a42c7af588 is a pointer to class: 
+org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7af588 {0x000001a42c7af590}
+ - instance size:     2
+ - klass size:        71
+ - access:            final synchronized synthetic 
+ - flags:             rewritten has_nonstatic_fields should_verify_class has_nonstatic_concrete_methods has_miranda_methods has_resolved_methods 
+ - state:             fully_initialized
+ - name:              'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions$$Lambda+0x000001a42c7af588'
+ - super:             'java/lang/Object'
+ - sub:               
+ - arrays:            null
+ - methods:           Array<T>(0x000001a472c10168)
+ - method ordering:   Array<T>(0x000001a42ba81838)
+ - default_methods:   Array<T>(0x000001a472c102e0)
+ - default vtable indices:   Array<T>(0x000001a472c102f0)
+ - local interfaces:  Array<T>(0x000001a472c10158)
+ - trans. interfaces: Array<T>(0x000001a472c10158)
+ - secondary supers: Array<T>(0x000001a472c10158)
+ - hash_slot:         12
+ - bitmap:            0x0000000800000000
+ - constants:         constant pool [28] {0x000001a472c10008} for 'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions$$Lambda+0x000001a42c7af588' cache=0x000001a472c10300
+ - class loader data:  loader data: 0x000001a4735ef6d0 for instance a 'org/eclipse/osgi/internal/loader/EquinoxClassLoader'{0x000000008059a420}
+ - inner classes:     Array<T>(0x000001a42b6115b8)
+ - nest members:     Array<T>(0x000001a42b6115b8)
+ - permitted subclasses:     Array<T>(0x000001a42b6115b8)
+ - java mirror:       a 'java/lang/Class'{0x000000008514cd00} = 'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions$$Lambda+0x000001a42c7af588'
+ - vtable length      6  (start addr: 0x000001a42c7af758)
+ - itable length      6 (start addr: 0x000001a42c7af788)
+ - ---- static fields (0 words):
+ - ---- non-static fields (1 words):
+ - private final 'arg$1' 'Lorg/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions;' @12 
+ - non-static oop maps: 12-12 
+R8 =0x000001a476d10301 points into unknown readable memory: 9e ab 74 a4 01 00 00
+R9 =0x000001a475662220 points into unknown readable memory: 0x000001a475665990 | 90 59 66 75 a4 01 00 00
+R10=0x0000000000000004 is an unknown value
+R11=0x0000009ec8ffe510 is pointing into the stack for thread: 0x000001a4146ad540
+R12=0x0000000000000020 is an unknown value
+R13=0x00000000000000b5 is an unknown value
+R14=0x0000009ec8ffe620 is pointing into the stack for thread: 0x000001a4146ad540
+R15=0x0000009ec8ffe6a8 is pointing into the stack for thread: 0x000001a4146ad540
+
+Top of Stack: (sp=0x0000009ec8ffe4e0)
+0x0000009ec8ffe4e0:   0000000000000004 0000000000000000
+0x0000009ec8ffe4f0:   000001a476dcf4e8 0000000000000000
+0x0000009ec8ffe500:   000001a42c2d6ba0 00007ffba31bb0b5
+0x0000009ec8ffe510:   000001a42c2d6ba0 0000009ec8fff5b0
+0x0000009ec8ffe520:   0000000000000001 0000000000000020
+0x0000009ec8ffe530:   000001a475662bb0 00007ffba2c8972c
+0x0000009ec8ffe540:   000001a42c2d6ba0 000001a475662db8
+0x0000009ec8ffe550:   0000000000000008 000001a475666310
+0x0000009ec8ffe560:   000001a476dcf300 0000009ec8ffea70
+0x0000009ec8ffe570:   0000000000000070 0000009ec8fff5b0
+0x0000009ec8ffe580:   0000009ec8ffe6a8 00007ffba2c894e0
+0x0000009ec8ffe590:   0000000000000008 000001a41469fcb0
+0x0000009ec8ffe5a0:   0000009ec8ffe620 00007ffba323aac9
+0x0000009ec8ffe5b0:   000001a475662bb0 000001a4756662f0
+0x0000009ec8ffe5c0:   000001a42b60a038 000001a475662bb0
+0x0000009ec8ffe5d0:   000001a4732d1758 00007ffba2c8cac6
+0x0000009ec8ffe5e0:   000001a475666280 0000009ec8ffe660
+0x0000009ec8ffe5f0:   0000000000000008 000001a4146ad540
+0x0000009ec8ffe600:   000001a475662bb0 00007ffba2c8ab81
+0x0000009ec8ffe610:   0000000000000000 0000009ec8ffee00
+0x0000009ec8ffe620:   000001a472c10000 000001a4146ad540
+0x0000009ec8ffe630:   000001a476dcf218 00007ffba2c86c30
+0x0000009ec8ffe640:   0000000000000000 0000000000000000
+0x0000009ec8ffe650:   000001a475665da0 0000009ec8ffea70
+0x0000009ec8ffe660:   00000000000000b5 0000009ec8fff5b0
+0x0000009ec8ffe670:   0000000000000000 0000000000000020
+0x0000009ec8ffe680:   0000000000000001 000001a475666200
+0x0000009ec8ffe690:   000001a475662bb0 00007ffba2c89341
+0x0000009ec8ffe6a0:   0000000000000001 000001a472c10000
+0x0000009ec8ffe6b0:   0000000000000001 0000000000000000
+0x0000009ec8ffe6c0:   0000000000000070 0000009ec8fff5b0
+0x0000009ec8ffe6d0:   00000000000000b5 00007ffba2c89229 
+
+Instructions: (pc=0x00007ffba2e68369)
+0x00007ffba2e68269:   20 0f b6 81 31 01 00 00 48 8b ea 48 8b f9 3c 01
+0x00007ffba2e68279:   73 09 f6 81 36 01 00 00 08 74 3c 48 8b 81 90 01
+0x00007ffba2e68289:   00 00 48 89 74 24 38 48 63 30 48 85 f6 7e 23 48
+0x00007ffba2e68299:   89 5c 24 30 33 db 90 48 8b 8f 90 01 00 00 48 8b
+0x00007ffba2e682a9:   4c d9 08 ff d5 48 ff c3 48 3b de 7c ea 48 8b 5c
+0x00007ffba2e682b9:   24 30 48 8b 74 24 38 48 8b 6c 24 40 48 83 c4 20
+0x00007ffba2e682c9:   5f c3 cc cc cc cc cc 40 53 48 83 ec 20 8b 81 b0
+0x00007ffba2e682d9:   00 00 00 48 8b d9 c1 e8 1a a8 01 74 77 48 83 b9
+0x00007ffba2e682e9:   d0 00 00 00 00 75 6d 48 8b 89 98 00 00 00 80 79
+0x00007ffba2e682f9:   21 00 74 60 48 8b 05 9c 97 8c 00 48 3b c8 74 71
+0x00007ffba2e68309:   48 8b 49 08 48 85 c9 74 68 ff 15 08 ed 85 00 48
+0x00007ffba2e68319:   85 c0 74 2f 48 8b 83 98 00 00 00 48 8b 48 08 48
+0x00007ffba2e68329:   85 c9 75 04 33 c0 eb 06 ff 15 e9 ec 85 00 48 8b
+0x00007ffba2e68339:   c8 e8 51 66 02 00 48 8b c8 48 83 c4 20 5b e9 94
+0x00007ffba2e68349:   32 02 00 48 8b 05 4d 97 8c 00 48 8b 40 50 48 83
+0x00007ffba2e68359:   c4 20 5b c3 48 8b 83 d0 00 00 00 48 85 c0 74 0a
+0x00007ffba2e68369:   48 8b 40 08 48 83 c4 20 5b c3 48 8b 83 98 00 00
+0x00007ffba2e68379:   00 48 8b 40 50 48 83 c4 20 5b c3 cc cc cc cc cc
+0x00007ffba2e68389:   cc cc cc cc cc cc cc 4c 8b dc 55 41 56 41 57 49
+0x00007ffba2e68399:   8d 6b a8 48 81 ec 40 01 00 00 48 8b 05 fe 3f 89
+0x00007ffba2e683a9:   00 48 33 c4 48 89 45 10 48 8b 81 f8 00 00 00 4c
+0x00007ffba2e683b9:   8b fa 4c 8b f1 48 85 c0 0f 85 30 04 00 00 66 83
+0x00007ffba2e683c9:   b9 28 01 00 00 00 49 89 5b 18 49 89 73 e0 49 89
+0x00007ffba2e683d9:   7b d8 4d 89 63 d0 4d 89 6b c8 4c 8b aa 18 03 00
+0x00007ffba2e683e9:   00 49 8b 45 20 49 8b 75 10 4d 8b 65 18 48 89 44
+0x00007ffba2e683f9:   24 68 49 8b 45 28 48 89 44 24 60 48 89 74 24 58
+0x00007ffba2e68409:   4c 89 64 24 48 0f 84 5c 03 00 00 48 8b 02 48 8b
+0x00007ffba2e68419:   ca ff 90 90 00 00 00 84 c0 75 4a 49 8b 86 e0 00
+0x00007ffba2e68429:   00 00 41 0f b7 96 28 01 00 00 48 8b 40 08 0f b6
+0x00007ffba2e68439:   44 10 04 3c 07 74 2e 48 8b 05 b9 54 8d 00 48 85
+0x00007ffba2e68449:   c0 0f 84 d0 00 00 00 49 8b ce e8 78 6c 1e 00 48
+0x00007ffba2e68459:   8b d0 48 8d 0d 66 3c 67 00 e8 19 7d ff ff 33 ff 
+
+
+Stack slot to memory mapping:
+
+stack at sp + 0 slots: 0x0000000000000004 is an unknown value
+stack at sp + 1 slots: 0x0 is null
+stack at sp + 2 slots: 0x000001a476dcf4e8 points into unknown readable memory: 0x000001a476dce050 | 50 e0 dc 76 a4 01 00 00
+stack at sp + 3 slots: 0x0 is null
+stack at sp + 4 slots: 0x000001a42c2d6ba0 is a pointer to class: 
+org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions {0x000001a42c2d6ba8}
+ - instance size:     99
+ - klass size:        71
+ - access:            public synchronized 
+ - flags:             rewritten has_nonstatic_fields should_verify_class has_localvariable_table has_vanilla_constructor has_resolved_methods 
+ - state:             fully_initialized
+ - name:              'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions'
+ - super:             'java/lang/Object'
+ - sub:               
+ - arrays:            null
+ - methods:           Array<T>(0x000001a4707874c0)
+ - method ordering:   Array<T>(0x000001a42ba81838)
+ - local interfaces:  Array<T>(0x000001a42b611630)
+ - trans. interfaces: Array<T>(0x000001a42b611630)
+ - secondary supers: Array<T>(0x000001a42b611180)
+ - hash_slot:         55
+ - bitmap:            0x0000000000000000
+ - constants:         constant pool [3620]/operands[972] {0x000001a4707a0008} for 'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions' cache=0x000001a4707b9768
+ - class loader data:  loader data: 0x000001a4735ef6d0 for instance a 'org/eclipse/osgi/internal/loader/EquinoxClassLoader'{0x000000008059a420}
+ - source file:       'DefaultCodeFormatterOptions.java'
+ - inner classes:     Array<T>(0x000001a4707b7fd8)
+ - nest members:     Array<T>(0x000001a4707a7f80)
+ - permitted subclasses:     Array<T>(0x000001a42b6115b8)
+ - java mirror:       a 'java/lang/Class'{0x0000000080dc70d0} = 'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions'
+ - vtable length      10  (start addr: 0x000001a42c2d6d70)
+ - itable length      2 (start addr: 0x000001a42c2d6dc0)
+ - ---- static fields (4 words):
+ - public static final 'TAB' 'I' @132 
+ - public static final 'SPACE' 'I' @136 
+ - public static final 'MIXED' 'I' @140 
+ - private static final 'DEFAULT_DISABLING_TAG' '[C' @112 
+ - private static final 'DEFAULT_ENABLING_TAG' '[C' @116 
+ - private static final 'KEEP_ON_ONE_LINE_VALUES' 'Ljava/util/List;' @120 
+ - private static final 'BRACE_POSITION_VALUES' 'Ljava/util/List;' @124 
+ - private static final 'PARENTHESIS_POSITION_VALUES' 'Ljava/util/List;' @128 
+ - ---- non-static fields (195 words):
+ - public 'alignment_for_annotations_on_type' 'I' @12 
+ - public 'alignment_for_type_annotations' 'I' @16 
+ - public 'alignment_for_annotations_on_enum_constant' 'I' @20 
+ - public 'alignment_for_annotations_on_field' 'I' @24 
+ - public 'alignment_for_annotations_on_method' 'I' @28 
+ - public 'alignment_for_annotations_on_package' 'I' @32 
+ - public 'alignment_for_annotations_on_parameter' 'I' @36 
+ - public 'alignment_for_annotations_on_local_variable' 'I' @40 
+ - public 'alignment_for_arguments_in_allocation_expression' 'I' @44 
+ - public 'alignment_for_arguments_in_annotation' 'I' @48 
+ - public 'alignment_for_arguments_in_enum_constant' 'I' @52 
+ - public 'alignment_for_arguments_in_explicit_constructor_call' 'I' @56 
+ - public 'alignment_for_arguments_in_method_invocation' 'I' @60 
+ - public 'alignment_for_arguments_in_qualified_allocation_expression' 'I' @64 
+ - public 'alignment_for_assertion_message' 'I' @68 
+ - public 'alignment_for_assignment' 'I' @72 
+ - public 'alignment_for_multiplicative_operator' 'I' @76 
+ - public 'alignment_for_additive_operator' 'I' @80 
+ - public 'alignment_for_string_concatenation' 'I' @84 
+ - public 'alignment_for_shift_operator' 'I' @88 
+ - public 'alignment_for_relational_operator' 'I' @92 
+ - public 'alignment_for_bitwise_operator' 'I' @96 
+ - public 'alignment_for_logical_operator' 'I' @100 
+ - public 'alignment_for_compact_if' 'I' @104 
+ - public 'alignment_for_compact_loop' 'I' @108 
+ - public 'alignment_for_conditional_expression' 'I' @112 
+ - public 'alignment_for_conditional_expression_chain' 'I' @116 
+ - public 'alignment_for_enum_constants' 'I' @120 
+ - public 'alignment_for_expressions_in_array_initializer' 'I' @124 
+ - public 'alignment_for_expressions_in_for_loop_header' 'I' @128 
+ - public 'alignment_for_expressions_in_switch_case_with_arrow' 'I' @132 
+ - public 'alignment_for_expressions_in_switch_case_with_colon' 'I' @136 
+ - public 'alignment_for_method_declaration' 'I' @140 
+ - public 'alignment_for_module_statements' 'I' @144 
+ - public 'alignment_for_multiple_fields' 'I' @148 
+ - public 'alignment_for_parameterized_type_references' 'I' @152 
+ - public 'alignment_for_parameters_in_constructor_declaration' 'I' @156 
+ - public 'alignment_for_parameters_in_method_declaration' 'I' @160 
+ - public 'alignment_for_permitted_types_in_type_declaration' 'I' @164 
+ - public 'alignment_for_record_components' 'I' @168 
+ - public 'alignment_for_selector_in_method_invocation' 'I' @172 
+ - public 'alignment_for_superclass_in_type_declaration' 'I' @176 
+ - public 'alignment_for_superinterfaces_in_enum_declaration' 'I' @180 
+ - public 'alignment_for_superinterfaces_in_record_declaration' 'I' @184 
+ - public 'alignment_for_superinterfaces_in_type_declaration' 'I' @188 
+ - public 'alignment_for_switch_case_with_arrow' 'I' @192 
+ - public 'alignment_for_throws_clause_in_constructor_declaration' 'I' @196 
+ - public 'alignment_for_throws_clause_in_method_declaration' 'I' @200 
+ - public 'alignment_for_type_arguments' 'I' @204 
+ - public 'alignment_for_type_parameters' 'I' @208 
+ - public 'alignment_for_resources_in_try' 'I' @212 
+ - public 'alignment_for_union_type_in_multicatch' 'I' @216 
+ - public 'align_fields_grouping_blank_lines' 'I' @220 
+ - public 'continuation_indentation' 'I' @224 
+ - public 'continuation_indentation_for_array_initializer' 'I' @228 
+ - public 'blank_lines_after_imports' 'I' @232 
+ - public 'blank_lines_after_package' 'I' @236 
+ - public 'blank_lines_before_field' 'I' @240 
+ - public 'blank_lines_before_first_class_body_declaration' 'I' @244 
+ - public 'blank_lines_after_last_class_body_declaration' 'I' @248 
+ - public 'blank_lines_before_imports' 'I' @252 
+ - public 'blank_lines_before_member_type' 'I' @256 
+ - public 'blank_lines_before_abstract_method' 'I' @260 
+ - public 'blank_lines_before_method' 'I' @264 
+ - public 'blank_lines_before_new_chunk' 'I' @268 
+ - public 'blank_lines_before_package' 'I' @272 
+ - public 'blank_lines_between_import_groups' 'I' @276 
+ - public 'blank_lines_between_type_declarations' 'I' @280 
+ - public 'blank_lines_at_beginning_of_method_body' 'I' @284 
+ - public 'blank_lines_at_end_of_method_body' 'I' @288 
+ - public 'blank_lines_at_beginning_of_code_block' 'I' @292 
+ - public 'blank_lines_at_end_of_code_block' 'I' @296 
+ - public 'blank_lines_before_code_block' 'I' @300 
+ - public 'blank_lines_after_code_block' 'I' @304 
+ - public 'blank_lines_between_statement_groups_in_switch' 'I' @308 
+ - public 'comment_line_length' 'I' @312 
+ - public 'indentation_size' 'I' @316 
+ - public 'number_of_empty_lines_to_preserve' 'I' @320 
+ - public 'tab_size' 'I' @324 
+ - public 'page_width' 'I' @328 
+ - public 'tab_char' 'I' @332 
+ - public 'text_block_indentation' 'I' @336 
+ - public 'initial_indentation_level' 'I' @340 
+ - public 'align_selector_in_method_invocation_on_expression_first_line' 'Z' @344 
+ - public 'align_type_members_on_columns' 'Z' @345 
+ - public 'align_variable_declarations_on_columns' 'Z' @346 
+ - public 'align_assignment_statements_on_columns' 'Z' @347 
+ - public 'align_arrows_in_switch_on_columns' 'Z' @348 
+ - public 'align_with_spaces' 'Z' @349 
+ - public 'comment_clear_blank_lines_in_javadoc_comment' 'Z' @350 
+ - public 'comment_clear_blank_lines_in_block_comment' 'Z' @351 
+ - public 'comment_new_lines_at_block_boundaries' 'Z' @352 
+ - public 'comment_new_lines_at_javadoc_boundaries' 'Z' @353 
+ - public 'comment_javadoc_do_not_separate_block_tags' 'Z' @354 
+ - public 'comment_format_javadoc_comment' 'Z' @355 
+ - public 'comment_format_line_comment' 'Z' @356 
+ - public 'comment_format_line_comment_starting_on_first_column' 'Z' @357 
+ - public 'comment_format_block_comment' 'Z' @358 
+ - public 'comment_format_header' 'Z' @359 
+ - public 'comment_format_html' 'Z' @360 
+ - public 'comment_format_source' 'Z' @361 
+ - public 'comment_indent_parameter_description' 'Z' @362 
+ - public 'comment_indent_tag_description' 'Z' @363 
+ - public 'comment_indent_root_tags' 'Z' @364 
+ - public 'comment_align_tags_names_descriptions' 'Z' @365 
+ - public 'comment_align_tags_descriptions_grouped' 'Z' @366 
+ - public 'comment_insert_empty_line_before_root_tags' 'Z' @367 
+ - public 'comment_insert_empty_line_between_different_tags' 'Z' @368 
+ - public 'comment_insert_new_line_for_parameter' 'Z' @369 
+ - public 'comment_preserve_white_space_between_code_and_line_comments' 'Z' @370 
+ - public 'comment_count_line_length_from_starting_position' 'Z' @371 
+ - public 'use_tags' 'Z' @372 
+ - public 'indent_statements_compare_to_block' 'Z' @373 
+ - public 'indent_statements_compare_to_body' 'Z' @374 
+ - public 'indent_body_declarations_compare_to_annotation_declaration_header' 'Z' @375 
+ - public 'indent_body_declarations_compare_to_enum_constant_header' 'Z' @376 
+ - public 'indent_body_declarations_compare_to_enum_declaration_header' 'Z' @377 
+ - public 'indent_body_declarations_compare_to_record_header' 'Z' @378 
+ - public 'indent_body_declarations_compare_to_type_header' 'Z' @379 
+ - public 'indent_breaks_compare_to_cases' 'Z' @380 
+ - public 'indent_empty_lines' 'Z' @381 
+ - public 'indent_switchstatements_compare_to_cases' 'Z' @382 
+ - public 'indent_switchstatements_compare_to_switch' 'Z' @383 
+ - public 'insert_new_line_after_annotation_on_type' 'Z' @384 
+ - public 'insert_new_line_after_type_annotation' 'Z' @385 
+ - public 'insert_new_line_after_annotation_on_enum_constant' 'Z' @386 
+ - public 'insert_new_line_after_annotation_on_field' 'Z' @387 
+ - public 'insert_new_line_after_annotation_on_method' 'Z' @388 
+ - public 'insert_new_line_after_annotation_on_package' 'Z' @389 
+ - public 'insert_new_line_after_annotation_on_parameter' 'Z' @390 
+ - public 'insert_new_line_after_annotation_on_local_variable' 'Z' @391 
+ - public 'insert_new_line_after_label' 'Z' @392 
+ - public 'insert_new_line_after_opening_brace_in_array_initializer' 'Z' @393 
+ - public 'insert_new_line_at_end_of_file_if_missing' 'Z' @394 
+ - public 'insert_new_line_before_catch_in_try_statement' 'Z' @395 
+ - public 'insert_new_line_before_closing_brace_in_array_initializer' 'Z' @396 
+ - public 'insert_new_line_before_else_in_if_statement' 'Z' @397 
+ - public 'insert_new_line_before_finally_in_try_statement' 'Z' @398 
+ - public 'insert_new_line_before_while_in_do_statement' 'Z' @399 
+ - public 'keep_simple_getter_setter_on_one_line' 'Z' @400 
+ - public 'insert_space_after_and_in_type_parameter' 'Z' @401 
+ - public 'insert_space_after_arrow_in_switch_case' 'Z' @402 
+ - public 'insert_space_after_arrow_in_switch_default' 'Z' @403 
+ - public 'insert_space_after_assignment_operator' 'Z' @404 
+ - public 'insert_space_after_at_in_annotation' 'Z' @405 
+ - public 'insert_space_after_at_in_annotation_type_declaration' 'Z' @406 
+ - public 'insert_space_after_multiplicative_operator' 'Z' @407 
+ - public 'insert_space_after_additive_operator' 'Z' @408 
+ - public 'insert_space_after_string_concatenation' 'Z' @409 
+ - public 'insert_space_after_shift_operator' 'Z' @410 
+ - public 'insert_space_after_relational_operator' 'Z' @411 
+ - public 'insert_space_after_bitwise_operator' 'Z' @412 
+ - public 'insert_space_after_logical_operator' 'Z' @413 
+ - public 'insert_space_after_closing_angle_bracket_in_type_arguments' 'Z' @414 
+ - public 'insert_space_after_closing_angle_bracket_in_type_parameters' 'Z' @415 
+ - public 'insert_space_after_closing_paren_in_cast' 'Z' @416 
+ - public 'insert_space_after_closing_brace_in_block' 'Z' @417 
+ - public 'insert_space_after_colon_in_assert' 'Z' @418 
+ - public 'insert_space_after_colon_in_case' 'Z' @419 
+ - public 'insert_space_after_colon_in_conditional' 'Z' @420 
+ - public 'insert_space_after_colon_in_for' 'Z' @421 
+ - public 'insert_space_after_colon_in_labeled_statement' 'Z' @422 
+ - public 'insert_space_after_comma_in_allocation_expression' 'Z' @423 
+ - public 'insert_space_after_comma_in_annotation' 'Z' @424 
+ - public 'insert_space_after_comma_in_array_initializer' 'Z' @425 
+ - public 'insert_space_after_comma_in_constructor_declaration_parameters' 'Z' @426 
+ - public 'insert_space_after_comma_in_constructor_declaration_throws' 'Z' @427 
+ - public 'insert_space_after_comma_in_enum_constant_arguments' 'Z' @428 
+ - public 'insert_space_after_comma_in_enum_declarations' 'Z' @429 
+ - public 'insert_space_after_comma_in_explicit_constructor_call_arguments' 'Z' @430 
+ - public 'insert_space_after_comma_in_for_increments' 'Z' @431 
+ - public 'insert_space_after_comma_in_for_inits' 'Z' @432 
+ - public 'insert_space_after_comma_in_method_invocation_arguments' 'Z' @433 
+ - public 'insert_space_after_comma_in_method_declaration_parameters' 'Z' @434 
+ - public 'insert_space_after_comma_in_method_declaration_throws' 'Z' @435 
+ - public 'insert_space_after_comma_in_multiple_field_declarations' 'Z' @436 
+ - public 'insert_space_after_comma_in_multiple_local_declarations' 'Z' @437 
+ - public 'insert_space_after_comma_in_parameterized_type_reference' 'Z' @438 
+ - public 'insert_space_after_comma_in_permitted_types' 'Z' @439 
+ - public 'insert_space_after_comma_in_record_components' 'Z' @440 
+ - public 'insert_space_after_comma_in_superinterfaces' 'Z' @441 
+ - public 'insert_space_after_comma_in_switch_case_expressions' 'Z' @442 
+ - public 'insert_space_after_comma_in_type_arguments' 'Z' @443 
+ - public 'insert_space_after_comma_in_type_parameters' 'Z' @444 
+ - public 'insert_space_after_ellipsis' 'Z' @445 
+ - public 'insert_space_after_lambda_arrow' 'Z' @446 
+ - public 'insert_space_after_not_operator' 'Z' @447 
+ - public 'insert_space_after_opening_angle_bracket_in_parameterized_type_reference' 'Z' @448 
+ - public 'insert_space_after_opening_angle_bracket_in_type_arguments' 'Z' @449 
+ - public 'insert_space_after_opening_angle_bracket_in_type_parameters' 'Z' @450 
+ - public 'insert_space_after_opening_bracket_in_array_allocation_expression' 'Z' @451 
+ - public 'insert_space_after_opening_bracket_in_array_reference' 'Z' @452 
+ - public 'insert_space_after_opening_brace_in_array_initializer' 'Z' @453 
+ - public 'insert_space_after_opening_paren_in_annotation' 'Z' @454 
+ - public 'insert_space_after_opening_paren_in_cast' 'Z' @455 
+ - public 'insert_space_after_opening_paren_in_catch' 'Z' @456 
+ - public 'insert_space_after_opening_paren_in_constructor_declaration' 'Z' @457 
+ - public 'insert_space_after_opening_paren_in_enum_constant' 'Z' @458 
+ - public 'insert_space_after_opening_paren_in_for' 'Z' @459 
+ - public 'insert_space_after_opening_paren_in_if' 'Z' @460 
+ - public 'insert_space_after_opening_paren_in_method_declaration' 'Z' @461 
+ - public 'insert_space_after_opening_paren_in_method_invocation' 'Z' @462 
+ - public 'insert_space_after_opening_paren_in_parenthesized_expression' 'Z' @463 
+ - public 'insert_space_after_opening_paren_in_record_declaration' 'Z' @464 
+ - public 'insert_space_after_opening_paren_in_switch' 'Z' @465 
+ - public 'insert_space_after_opening_paren_in_synchronized' 'Z' @466 
+ - public 'insert_space_after_opening_paren_in_try' 'Z' @467 
+ - public 'insert_space_after_opening_paren_in_while' 'Z' @468 
+ - public 'insert_space_after_postfix_operator' 'Z' @469 
+ - public 'insert_space_after_prefix_operator' 'Z' @470 
+ - public 'insert_space_after_question_in_conditional' 'Z' @471 
+ - public 'insert_space_after_question_in_wilcard' 'Z' @472 
+ - public 'insert_space_after_semicolon_in_for' 'Z' @473 
+ - public 'insert_space_after_semicolon_in_try_resources' 'Z' @474 
+ - public 'insert_space_after_unary_operator' 'Z' @475 
+ - public 'insert_space_before_and_in_type_parameter' 'Z' @476 
+ - public 'insert_space_before_arrow_in_switch_case' 'Z' @477 
+ - public 'insert_space_before_arrow_in_switch_default' 'Z' @478 
+ - public 'insert_space_before_at_in_annotation_type_declaration' 'Z' @479 
+ - public 'insert_space_before_assignment_operator' 'Z' @480 
+ - public 'insert_space_before_multiplicative_operator' 'Z' @481 
+ - public 'insert_space_before_additive_operator' 'Z' @482 
+ - public 'insert_space_before_string_concatenation' 'Z' @483 
+ - public 'insert_space_before_shift_operator' 'Z' @484 
+ - public 'insert_space_before_relational_operator' 'Z' @485 
+ - public 'insert_space_before_bitwise_operator' 'Z' @486 
+ - public 'insert_space_before_logical_operator' 'Z' @487 
+ - public 'insert_space_before_closing_angle_bracket_in_parameterized_type_reference' 'Z' @488 
+ - public 'insert_space_before_closing_angle_bracket_in_type_arguments' 'Z' @489 
+ - public 'insert_space_before_closing_angle_bracket_in_type_parameters' 'Z' @490 
+ - public 'insert_space_before_closing_brace_in_array_initializer' 'Z' @491 
+ - public 'insert_space_before_closing_bracket_in_array_allocation_expression' 'Z' @492 
+ - public 'insert_space_before_closing_bracket_in_array_reference' 'Z' @493 
+ - public 'insert_space_before_closing_paren_in_annotation' 'Z' @494 
+ - public 'insert_space_before_closing_paren_in_cast' 'Z' @495 
+ - public 'insert_space_before_closing_paren_in_catch' 'Z' @496 
+ - public 'insert_space_before_closing_paren_in_constructor_declaration' 'Z' @497 
+ - public 'insert_space_before_closing_paren_in_enum_constant' 'Z' @498 
+ - public 'insert_space_before_closing_paren_in_for' 'Z' @499 
+ - public 'insert_space_before_closing_paren_in_if' 'Z' @500 
+ - public 'insert_space_before_closing_paren_in_method_declaration' 'Z' @501 
+ - public 'insert_space_before_closing_paren_in_method_invocation' 'Z' @502 
+ - public 'insert_space_before_closing_paren_in_parenthesized_expression' 'Z' @503 
+ - public 'insert_space_before_closing_paren_in_record_declaration' 'Z' @504 
+ - public 'insert_space_before_closing_paren_in_switch' 'Z' @505 
+ - public 'insert_space_before_closing_paren_in_synchronized' 'Z' @506 
+ - public 'insert_space_before_closing_paren_in_try' 'Z' @507 
+ - public 'insert_space_before_closing_paren_in_while' 'Z' @508 
+ - public 'insert_space_before_colon_in_assert' 'Z' @509 
+ - public 'insert_space_before_colon_in_case' 'Z' @510 
+ - public 'insert_space_before_colon_in_conditional' 'Z' @511 
+ - public 'insert_space_before_colon_in_default' 'Z' @512 
+ - public 'insert_space_before_colon_in_for' 'Z' @513 
+ - public 'insert_space_before_colon_in_labeled_statement' 'Z' @514 
+ - public 'insert_space_before_comma_in_allocation_expression' 'Z' @515 
+ - public 'insert_space_before_comma_in_annotation' 'Z' @516 
+ - public 'insert_space_before_comma_in_array_initializer' 'Z' @517 
+ - public 'insert_space_before_comma_in_constructor_declaration_parameters' 'Z' @518 
+ - public 'insert_space_before_comma_in_constructor_declaration_throws' 'Z' @519 
+ - public 'insert_space_before_comma_in_enum_constant_arguments' 'Z' @520 
+ - public 'insert_space_before_comma_in_enum_declarations' 'Z' @521 
+ - public 'insert_space_before_comma_in_explicit_constructor_call_arguments' 'Z' @522 
+ - public 'insert_space_before_comma_in_for_increments' 'Z' @523 
+ - public 'insert_space_before_comma_in_for_inits' 'Z' @524 
+ - public 'insert_space_before_comma_in_method_invocation_arguments' 'Z' @525 
+ - public 'insert_space_before_comma_in_method_declaration_parameters' 'Z' @526 
+ - public 'insert_space_before_comma_in_method_declaration_throws' 'Z' @527 
+ - public 'insert_space_before_comma_in_multiple_field_declarations' 'Z' @528 
+ - public 'insert_space_before_comma_in_multiple_local_declarations' 'Z' @529 
+ - public 'insert_space_before_comma_in_parameterized_type_reference' 'Z' @530 
+ - public 'insert_space_before_comma_in_permitted_types' 'Z' @531 
+ - public 'insert_space_before_comma_in_record_components' 'Z' @532 
+ - public 'insert_space_before_comma_in_superinterfaces' 'Z' @533 
+ - public 'insert_space_before_comma_in_switch_case_expressions' 'Z' @534 
+ - public 'insert_space_before_comma_in_type_arguments' 'Z' @535 
+ - public 'insert_space_before_comma_in_type_parameters' 'Z' @536 
+ - public 'insert_space_before_ellipsis' 'Z' @537 
+ - public 'insert_space_before_lambda_arrow' 'Z' @538 
+ - public 'insert_space_before_parenthesized_expression_in_return' 'Z' @539 
+ - public 'insert_space_before_parenthesized_expression_in_throw' 'Z' @540 
+ - public 'insert_space_before_question_in_wilcard' 'Z' @541 
+ - public 'insert_space_before_opening_angle_bracket_in_parameterized_type_reference' 'Z' @542 
+ - public 'insert_space_before_opening_angle_bracket_in_type_arguments' 'Z' @543 
+ - public 'insert_space_before_opening_angle_bracket_in_type_parameters' 'Z' @544 
+ - public 'insert_space_before_opening_brace_in_annotation_type_declaration' 'Z' @545 
+ - public 'insert_space_before_opening_brace_in_anonymous_type_declaration' 'Z' @546 
+ - public 'insert_space_before_opening_brace_in_array_initializer' 'Z' @547 
+ - public 'insert_space_before_opening_brace_in_block' 'Z' @548 
+ - public 'insert_space_before_opening_brace_in_constructor_declaration' 'Z' @549 
+ - public 'insert_space_before_opening_brace_in_enum_constant' 'Z' @550 
+ - public 'insert_space_before_opening_brace_in_enum_declaration' 'Z' @551 
+ - public 'insert_space_before_opening_brace_in_method_declaration' 'Z' @552 
+ - public 'insert_space_before_opening_brace_in_record_constructor' 'Z' @553 
+ - public 'insert_space_before_opening_brace_in_record_declaration' 'Z' @554 
+ - public 'insert_space_before_opening_brace_in_type_declaration' 'Z' @555 
+ - public 'insert_space_before_opening_bracket_in_array_allocation_expression' 'Z' @556 
+ - public 'insert_space_before_opening_bracket_in_array_reference' 'Z' @557 
+ - public 'insert_space_before_opening_bracket_in_array_type_reference' 'Z' @558 
+ - public 'insert_space_before_opening_paren_in_annotation' 'Z' @559 
+ - public 'insert_space_before_opening_paren_in_annotation_type_member_declaration' 'Z' @560 
+ - public 'insert_space_before_opening_paren_in_catch' 'Z' @561 
+ - public 'insert_space_before_opening_paren_in_constructor_declaration' 'Z' @562 
+ - public 'insert_space_before_opening_paren_in_enum_constant' 'Z' @563 
+ - public 'insert_space_before_opening_paren_in_for' 'Z' @564 
+ - public 'insert_space_before_opening_paren_in_if' 'Z' @565 
+ - public 'insert_space_before_opening_paren_in_method_invocation' 'Z' @566 
+ - public 'insert_space_before_opening_paren_in_method_declaration' 'Z' @567 
+ - public 'insert_space_before_opening_paren_in_record_declaration' 'Z' @568 
+ - public 'insert_space_before_opening_paren_in_switch' 'Z' @569 
+ - public 'insert_space_before_opening_paren_in_try' 'Z' @570 
+ - public 'insert_space_before_opening_brace_in_switch' 'Z' @571 
+ - public 'insert_space_before_opening_paren_in_synchronized' 'Z' @572 
+ - public 'insert_space_before_opening_paren_in_parenthesized_expression' 'Z' @573 
+ - public 'insert_space_before_opening_paren_in_while' 'Z' @574 
+ - public 'insert_space_before_postfix_operator' 'Z' @575 
+ - public 'insert_space_before_prefix_operator' 'Z' @576 
+ - public 'insert_space_before_question_in_conditional' 'Z' @577 
+ - public 'insert_space_before_semicolon' 'Z' @578 
+ - public 'insert_space_before_semicolon_in_for' 'Z' @579 
+ - public 'insert_space_before_semicolon_in_try_resources' 'Z' @580 
+ - public 'insert_space_before_unary_operator' 'Z' @581 
+ - public 'insert_space_between_brackets_in_array_type_reference' 'Z' @582 
+ - public 'insert_space_between_empty_braces_in_array_initializer' 'Z' @583 
+ - public 'insert_space_between_empty_brackets_in_array_allocation_expression' 'Z' @584 
+ - public 'insert_space_between_empty_parens_in_annotation_type_member_declaration' 'Z' @585 
+ - public 'insert_space_between_empty_parens_in_constructor_declaration' 'Z' @586 
+ - public 'insert_space_between_empty_parens_in_enum_constant' 'Z' @587 
+ - public 'insert_space_between_empty_parens_in_method_declaration' 'Z' @588 
+ - public 'insert_space_between_empty_parens_in_method_invocation' 'Z' @589 
+ - public 'compact_else_if' 'Z' @590 
+ - public 'keep_guardian_clause_on_one_line' 'Z' @591 
+ - public 'keep_else_statement_on_same_line' 'Z' @592 
+ - public 'keep_empty_array_initializer_on_one_line' 'Z' @593 
+ - public 'keep_simple_if_on_one_line' 'Z' @594 
+ - public 'keep_then_statement_on_same_line' 'Z' @595 
+ - public 'keep_simple_for_body_on_same_line' 'Z' @596 
+ - public 'keep_simple_while_body_on_same_line' 'Z' @597 
+ - public 'keep_simple_do_while_body_on_same_line' 'Z' @598 
+ - public 'never_indent_block_comments_on_first_column' 'Z' @599 
+ - public 'never_indent_line_comments_on_first_column' 'Z' @600 
+ - public 'join_wrapped_lines' 'Z' @601 
+ - public 'join_lines_in_comments' 'Z' @602 
+ - public 'join_line_comments' 'Z' @603 
+ - public 'put_empty_statement_on_new_line' 'Z' @604 
+ - public 'use_tabs_only_for_leading_indentations' 'Z' @605 
+ - public 'wrap_before_multiplicative_operator' 'Z' @606 
+ - public 'wrap_before_additive_operator' 'Z' @607 
+ - public 'wrap_before_assertion_message_operator' 'Z' @608 
+ - public 'wrap_before_string_concatenation' 'Z' @609 
+ - public 'wrap_before_shift_operator' 'Z' @610 
+ - public 'wrap_before_relational_operator' 'Z' @611 
+ - public 'wrap_before_bitwise_operator' 'Z' @612 
+ - public 'wrap_before_logical_operator' 'Z' @613 
+ - public 'wrap_before_or_operator_multicatch' 'Z' @614 
+ - public 'wrap_before_conditional_operator' 'Z' @615 
+ - public 'wrap_before_assignment_operator' 'Z' @616 
+ - public 'wrap_before_switch_case_arrow_operator' 'Z' @617 
+ - public 'wrap_outer_expressions_when_nested' 'Z' @618 
+ - public 'brace_position_for_annotation_type_declaration' 'Ljava/lang/String;' @620 
+ - public 'brace_position_for_anonymous_type_declaration' 'Ljava/lang/String;' @624 
+ - public 'brace_position_for_array_initializer' 'Ljava/lang/String;' @628 
+ - public 'brace_position_for_block' 'Ljava/lang/String;' @632 
+ - public 'brace_position_for_block_in_case' 'Ljava/lang/String;' @636 
+ - public 'brace_position_for_block_in_case_after_arrow' 'Ljava/lang/String;' @640 
+ - public 'brace_position_for_constructor_declaration' 'Ljava/lang/String;' @644 
+ - public 'brace_position_for_enum_constant' 'Ljava/lang/String;' @648 
+ - public 'brace_position_for_enum_declaration' 'Ljava/lang/String;' @652 
+ - public 'brace_position_for_lambda_body' 'Ljava/lang/String;' @656 
+ - public 'brace_position_for_method_declaration' 'Ljava/lang/String;' @660 
+ - public 'brace_position_for_type_declaration' 'Ljava/lang/String;' @664 
+ - public 'brace_position_for_record_constructor' 'Ljava/lang/String;' @668 
+ - public 'brace_position_for_record_declaration' 'Ljava/lang/String;' @672 
+ - public 'brace_position_for_switch' 'Ljava/lang/String;' @676 
+ - public 'parenthesis_positions_in_method_declaration' 'Ljava/lang/String;' @680 
+ - public 'parenthesis_positions_in_method_invocation' 'Ljava/lang/String;' @684 
+ - public 'parenthesis_positions_in_enum_constant_declaration' 'Ljava/lang/String;' @688 
+ - public 'parenthesis_positions_in_record_declaration' 'Ljava/lang/String;' @692 
+ - public 'parenthesis_positions_in_if_while_statement' 'Ljava/lang/String;' @696 
+ - public 'parenthesis_positions_in_for_statement' 'Ljava/lang/String;' @700 
+ - public 'parenthesis_positions_in_switch_statement' 'Ljava/lang/String;' @704 
+ - public 'parenthesis_positions_in_try_clause' 'Ljava/lang/String;' @708 
+ - public 'parenthesis_positions_in_catch_clause' 'Ljava/lang/String;' @712 
+ - public 'parenthesis_positions_in_annotation' 'Ljava/lang/String;' @716 
+ - public 'parenthesis_positions_in_lambda_declaration' 'Ljava/lang/String;' @720 
+ - public 'disabling_tag' '[C' @724 
+ - public 'enabling_tag' '[C' @728 
+ - public 'keep_loop_body_block_on_one_line' 'Ljava/lang/String;' @732 
+ - public 'keep_if_then_body_block_on_one_line' 'Ljava/lang/String;' @736 
+ - public 'keep_switch_body_block_on_one_line' 'Ljava/lang/String;' @740 
+ - public 'keep_switch_case_with_arrow_on_one_line' 'Ljava/lang/String;' @744 
+ - public 'keep_code_block_on_one_line' 'Ljava/lang/String;' @748 
+ - public 'keep_lambda_body_block_on_one_line' 'Ljava/lang/String;' @752 
+ - public 'keep_method_body_on_one_line' 'Ljava/lang/String;' @756 
+ - public 'keep_type_declaration_on_one_line' 'Ljava/lang/String;' @760 
+ - public 'keep_anonymous_type_declaration_on_one_line' 'Ljava/lang/String;' @764 
+ - public 'keep_enum_declaration_on_one_line' 'Ljava/lang/String;' @768 
+ - public 'keep_enum_constant_declaration_on_one_line' 'Ljava/lang/String;' @772 
+ - public 'keep_annotation_declaration_on_one_line' 'Ljava/lang/String;' @776 
+ - public 'keep_record_declaration_on_one_line' 'Ljava/lang/String;' @780 
+ - public 'keep_record_constructor_on_one_line' 'Ljava/lang/String;' @784 
+ - public 'line_separator' 'Ljava/lang/String;' @788 
+ - non-static oop maps: 620-788 
+stack at sp + 5 slots: 0x00007ffba31bb0b5 jvm.dll
+stack at sp + 6 slots: 0x000001a42c2d6ba0 is a pointer to class: 
+org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions {0x000001a42c2d6ba8}
+ - instance size:     99
+ - klass size:        71
+ - access:            public synchronized 
+ - flags:             rewritten has_nonstatic_fields should_verify_class has_localvariable_table has_vanilla_constructor has_resolved_methods 
+ - state:             fully_initialized
+ - name:              'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions'
+ - super:             'java/lang/Object'
+ - sub:               
+ - arrays:            null
+ - methods:           Array<T>(0x000001a4707874c0)
+ - method ordering:   Array<T>(0x000001a42ba81838)
+ - local interfaces:  Array<T>(0x000001a42b611630)
+ - trans. interfaces: Array<T>(0x000001a42b611630)
+ - secondary supers: Array<T>(0x000001a42b611180)
+ - hash_slot:         55
+ - bitmap:            0x0000000000000000
+ - constants:         constant pool [3620]/operands[972] {0x000001a4707a0008} for 'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions' cache=0x000001a4707b9768
+ - class loader data:  loader data: 0x000001a4735ef6d0 for instance a 'org/eclipse/osgi/internal/loader/EquinoxClassLoader'{0x000000008059a420}
+ - source file:       'DefaultCodeFormatterOptions.java'
+ - inner classes:     Array<T>(0x000001a4707b7fd8)
+ - nest members:     Array<T>(0x000001a4707a7f80)
+ - permitted subclasses:     Array<T>(0x000001a42b6115b8)
+ - java mirror:       a 'java/lang/Class'{0x0000000080dc70d0} = 'org/eclipse/jdt/internal/formatter/DefaultCodeFormatterOptions'
+ - vtable length      10  (start addr: 0x000001a42c2d6d70)
+ - itable length      2 (start addr: 0x000001a42c2d6dc0)
+ - ---- static fields (4 words):
+ - public static final 'TAB' 'I' @132 
+ - public static final 'SPACE' 'I' @136 
+ - public static final 'MIXED' 'I' @140 
+ - private static final 'DEFAULT_DISABLING_TAG' '[C' @112 
+ - private static final 'DEFAULT_ENABLING_TAG' '[C' @116 
+ - private static final 'KEEP_ON_ONE_LINE_VALUES' 'Ljava/util/List;' @120 
+ - private static final 'BRACE_POSITION_VALUES' 'Ljava/util/List;' @124 
+ - private static final 'PARENTHESIS_POSITION_VALUES' 'Ljava/util/List;' @128 
+ - ---- non-static fields (195 words):
+ - public 'alignment_for_annotations_on_type' 'I' @12 
+ - public 'alignment_for_type_annotations' 'I' @16 
+ - public 'alignment_for_annotations_on_enum_constant' 'I' @20 
+ - public 'alignment_for_annotations_on_field' 'I' @24 
+ - public 'alignment_for_annotations_on_method' 'I' @28 
+ - public 'alignment_for_annotations_on_package' 'I' @32 
+ - public 'alignment_for_annotations_on_parameter' 'I' @36 
+ - public 'alignment_for_annotations_on_local_variable' 'I' @40 
+ - public 'alignment_for_arguments_in_allocation_expression' 'I' @44 
+ - public 'alignment_for_arguments_in_annotation' 'I' @48 
+ - public 'alignment_for_arguments_in_enum_constant' 'I' @52 
+ - public 'alignment_for_arguments_in_explicit_constructor_call' 'I' @56 
+ - public 'alignment_for_arguments_in_method_invocation' 'I' @60 
+ - public 'alignment_for_arguments_in_qualified_allocation_expression' 'I' @64 
+ - public 'alignment_for_assertion_message' 'I' @68 
+ - public 'alignment_for_assignment' 'I' @72 
+ - public 'alignment_for_multiplicative_operator' 'I' @76 
+ - public 'alignment_for_additive_operator' 'I' @80 
+ - public 'alignment_for_string_concatenation' 'I' @84 
+ - public 'alignment_for_shift_operator' 'I' @88 
+ - public 'alignment_for_relational_operator' 'I' @92 
+ - public 'alignment_for_bitwise_operator' 'I' @96 
+ - public 'alignment_for_logical_operator' 'I' @100 
+ - public 'alignment_for_compact_if' 'I' @104 
+ - public 'alignment_for_compact_loop' 'I' @108 
+ - public 'alignment_for_conditional_expression' 'I' @112 
+ - public 'alignment_for_conditional_expression_chain' 'I' @116 
+ - public 'alignment_for_enum_constants' 'I' @120 
+ - public 'alignment_for_expressions_in_array_initializer' 'I' @124 
+ - public 'alignment_for_expressions_in_for_loop_header' 'I' @128 
+ - public 'alignment_for_expressions_in_switch_case_with_arrow' 'I' @132 
+ - public 'alignment_for_expressions_in_switch_case_with_colon' 'I' @136 
+ - public 'alignment_for_method_declaration' 'I' @140 
+ - public 'alignment_for_module_statements' 'I' @144 
+ - public 'alignment_for_multiple_fields' 'I' @148 
+ - public 'alignment_for_parameterized_type_references' 'I' @152 
+ - public 'alignment_for_parameters_in_constructor_declaration' 'I' @156 
+ - public 'alignment_for_parameters_in_method_declaration' 'I' @160 
+ - public 'alignment_for_permitted_types_in_type_declaration' 'I' @164 
+ - public 'alignment_for_record_components' 'I' @168 
+ - public 'alignment_for_selector_in_method_invocation' 'I' @172 
+ - public 'alignment_for_superclass_in_type_declaration' 'I' @176 
+ - public 'alignment_for_superinterfaces_in_enum_declaration' 'I' @180 
+ - public 'alignment_for_superinterfaces_in_record_declaration' 'I' @184 
+ - public 'alignment_for_superinterfaces_in_type_declaration' 'I' @188 
+ - public 'alignment_for_switch_case_with_arrow' 'I' @192 
+ - public 'alignment_for_throws_clause_in_constructor_declaration' 'I' @196 
+ - public 'alignment_for_throws_clause_in_method_declaration' 'I' @200 
+ - public 'alignment_for_type_arguments' 'I' @204 
+ - public 'alignment_for_type_parameters' 'I' @208 
+ - public 'alignment_for_resources_in_try' 'I' @212 
+ - public 'alignment_for_union_type_in_multicatch' 'I' @216 
+ - public 'align_fields_grouping_blank_lines' 'I' @220 
+ - public 'continuation_indentation' 'I' @224 
+ - public 'continuation_indentation_for_array_initializer' 'I' @228 
+ - public 'blank_lines_after_imports' 'I' @232 
+ - public 'blank_lines_after_package' 'I' @236 
+ - public 'blank_lines_before_field' 'I' @240 
+ - public 'blank_lines_before_first_class_body_declaration' 'I' @244 
+ - public 'blank_lines_after_last_class_body_declaration' 'I' @248 
+ - public 'blank_lines_before_imports' 'I' @252 
+ - public 'blank_lines_before_member_type' 'I' @256 
+ - public 'blank_lines_before_abstract_method' 'I' @260 
+ - public 'blank_lines_before_method' 'I' @264 
+ - public 'blank_lines_before_new_chunk' 'I' @268 
+ - public 'blank_lines_before_package' 'I' @272 
+ - public 'blank_lines_between_import_groups' 'I' @276 
+ - public 'blank_lines_between_type_declarations' 'I' @280 
+ - public 'blank_lines_at_beginning_of_method_body' 'I' @284 
+ - public 'blank_lines_at_end_of_method_body' 'I' @288 
+ - public 'blank_lines_at_beginning_of_code_block' 'I' @292 
+ - public 'blank_lines_at_end_of_code_block' 'I' @296 
+ - public 'blank_lines_before_code_block' 'I' @300 
+ - public 'blank_lines_after_code_block' 'I' @304 
+ - public 'blank_lines_between_statement_groups_in_switch' 'I' @308 
+ - public 'comment_line_length' 'I' @312 
+ - public 'indentation_size' 'I' @316 
+ - public 'number_of_empty_lines_to_preserve' 'I' @320 
+ - public 'tab_size' 'I' @324 
+ - public 'page_width' 'I' @328 
+ - public 'tab_char' 'I' @332 
+ - public 'text_block_indentation' 'I' @336 
+ - public 'initial_indentation_level' 'I' @340 
+ - public 'align_selector_in_method_invocation_on_expression_first_line' 'Z' @344 
+ - public 'align_type_members_on_columns' 'Z' @345 
+ - public 'align_variable_declarations_on_columns' 'Z' @346 
+ - public 'align_assignment_statements_on_columns' 'Z' @347 
+ - public 'align_arrows_in_switch_on_columns' 'Z' @348 
+ - public 'align_with_spaces' 'Z' @349 
+ - public 'comment_clear_blank_lines_in_javadoc_comment' 'Z' @350 
+ - public 'comment_clear_blank_lines_in_block_comment' 'Z' @351 
+ - public 'comment_new_lines_at_block_boundaries' 'Z' @352 
+ - public 'comment_new_lines_at_javadoc_boundaries' 'Z' @353 
+ - public 'comment_javadoc_do_not_separate_block_tags' 'Z' @354 
+ - public 'comment_format_javadoc_comment' 'Z' @355 
+ - public 'comment_format_line_comment' 'Z' @356 
+ - public 'comment_format_line_comment_starting_on_first_column' 'Z' @357 
+ - public 'comment_format_block_comment' 'Z' @358 
+ - public 'comment_format_header' 'Z' @359 
+ - public 'comment_format_html' 'Z' @360 
+ - public 'comment_format_source' 'Z' @361 
+ - public 'comment_indent_parameter_description' 'Z' @362 
+ - public 'comment_indent_tag_description' 'Z' @363 
+ - public 'comment_indent_root_tags' 'Z' @364 
+ - public 'comment_align_tags_names_descriptions' 'Z' @365 
+ - public 'comment_align_tags_descriptions_grouped' 'Z' @366 
+ - public 'comment_insert_empty_line_before_root_tags' 'Z' @367 
+ - public 'comment_insert_empty_line_between_different_tags' 'Z' @368 
+ - public 'comment_insert_new_line_for_parameter' 'Z' @369 
+ - public 'comment_preserve_white_space_between_code_and_line_comments' 'Z' @370 
+ - public 'comment_count_line_length_from_starting_position' 'Z' @371 
+ - public 'use_tags' 'Z' @372 
+ - public 'indent_statements_compare_to_block' 'Z' @373 
+ - public 'indent_statements_compare_to_body' 'Z' @374 
+ - public 'indent_body_declarations_compare_to_annotation_declaration_header' 'Z' @375 
+ - public 'indent_body_declarations_compare_to_enum_constant_header' 'Z' @376 
+ - public 'indent_body_declarations_compare_to_enum_declaration_header' 'Z' @377 
+ - public 'indent_body_declarations_compare_to_record_header' 'Z' @378 
+ - public 'indent_body_declarations_compare_to_type_header' 'Z' @379 
+ - public 'indent_breaks_compare_to_cases' 'Z' @380 
+ - public 'indent_empty_lines' 'Z' @381 
+ - public 'indent_switchstatements_compare_to_cases' 'Z' @382 
+ - public 'indent_switchstatements_compare_to_switch' 'Z' @383 
+ - public 'insert_new_line_after_annotation_on_type' 'Z' @384 
+ - public 'insert_new_line_after_type_annotation' 'Z' @385 
+ - public 'insert_new_line_after_annotation_on_enum_constant' 'Z' @386 
+ - public 'insert_new_line_after_annotation_on_field' 'Z' @387 
+ - public 'insert_new_line_after_annotation_on_method' 'Z' @388 
+ - public 'insert_new_line_after_annotation_on_package' 'Z' @389 
+ - public 'insert_new_line_after_annotation_on_parameter' 'Z' @390 
+ - public 'insert_new_line_after_annotation_on_local_variable' 'Z' @391 
+ - public 'insert_new_line_after_label' 'Z' @392 
+ - public 'insert_new_line_after_opening_brace_in_array_initializer' 'Z' @393 
+ - public 'insert_new_line_at_end_of_file_if_missing' 'Z' @394 
+ - public 'insert_new_line_before_catch_in_try_statement' 'Z' @395 
+ - public 'insert_new_line_before_closing_brace_in_array_initializer' 'Z' @396 
+ - public 'insert_new_line_before_else_in_if_statement' 'Z' @397 
+ - public 'insert_new_line_before_finally_in_try_statement' 'Z' @398 
+ - public 'insert_new_line_before_while_in_do_statement' 'Z' @399 
+ - public 'keep_simple_getter_setter_on_one_line' 'Z' @400 
+ - public 'insert_space_after_and_in_type_parameter' 'Z' @401 
+ - public 'insert_space_after_arrow_in_switch_case' 'Z' @402 
+ - public 'insert_space_after_arrow_in_switch_default' 'Z' @403 
+ - public 'insert_space_after_assignment_operator' 'Z' @404 
+ - public 'insert_space_after_at_in_annotation' 'Z' @405 
+ - public 'insert_space_after_at_in_annotation_type_declaration' 'Z' @406 
+ - public 'insert_space_after_multiplicative_operator' 'Z' @407 
+ - public 'insert_space_after_additive_operator' 'Z' @408 
+ - public 'insert_space_after_string_concatenation' 'Z' @409 
+ - public 'insert_space_after_shift_operator' 'Z' @410 
+ - public 'insert_space_after_relational_operator' 'Z' @411 
+ - public 'insert_space_after_bitwise_operator' 'Z' @412 
+ - public 'insert_space_after_logical_operator' 'Z' @413 
+ - public 'insert_space_after_closing_angle_bracket_in_type_arguments' 'Z' @414 
+ - public 'insert_space_after_closing_angle_bracket_in_type_parameters' 'Z' @415 
+ - public 'insert_space_after_closing_paren_in_cast' 'Z' @416 
+ - public 'insert_space_after_closing_brace_in_block' 'Z' @417 
+ - public 'insert_space_after_colon_in_assert' 'Z' @418 
+ - public 'insert_space_after_colon_in_case' 'Z' @419 
+ - public 'insert_space_after_colon_in_conditional' 'Z' @420 
+ - public 'insert_space_after_colon_in_for' 'Z' @421 
+ - public 'insert_space_after_colon_in_labeled_statement' 'Z' @422 
+ - public 'insert_space_after_comma_in_allocation_expression' 'Z' @423 
+ - public 'insert_space_after_comma_in_annotation' 'Z' @424 
+ - public 'insert_space_after_comma_in_array_initializer' 'Z' @425 
+ - public 'insert_space_after_comma_in_constructor_declaration_parameters' 'Z' @426 
+ - public 'insert_space_after_comma_in_constructor_declaration_throws' 'Z' @427 
+ - public 'insert_space_after_comma_in_enum_constant_arguments' 'Z' @428 
+ - public 'insert_space_after_comma_in_enum_declarations' 'Z' @429 
+ - public 'insert_space_after_comma_in_explicit_constructor_call_arguments' 'Z' @430 
+ - public 'insert_space_after_comma_in_for_increments' 'Z' @431 
+ - public 'insert_space_after_comma_in_for_inits' 'Z' @432 
+ - public 'insert_space_after_comma_in_method_invocation_arguments' 'Z' @433 
+ - public 'insert_space_after_comma_in_method_declaration_parameters' 'Z' @434 
+ - public 'insert_space_after_comma_in_method_declaration_throws' 'Z' @435 
+ - public 'insert_space_after_comma_in_multiple_field_declarations' 'Z' @436 
+ - public 'insert_space_after_comma_in_multiple_local_declarations' 'Z' @437 
+ - public 'insert_space_after_comma_in_parameterized_type_reference' 'Z' @438 
+ - public 'insert_space_after_comma_in_permitted_types' 'Z' @439 
+ - public 'insert_space_after_comma_in_record_components' 'Z' @440 
+ - public 'insert_space_after_comma_in_superinterfaces' 'Z' @441 
+ - public 'insert_space_after_comma_in_switch_case_expressions' 'Z' @442 
+ - public 'insert_space_after_comma_in_type_arguments' 'Z' @443 
+ - public 'insert_space_after_comma_in_type_parameters' 'Z' @444 
+ - public 'insert_space_after_ellipsis' 'Z' @445 
+ - public 'insert_space_after_lambda_arrow' 'Z' @446 
+ - public 'insert_space_after_not_operator' 'Z' @447 
+ - public 'insert_space_after_opening_angle_bracket_in_parameterized_type_reference' 'Z' @448 
+ - public 'insert_space_after_opening_angle_bracket_in_type_arguments' 'Z' @449 
+ - public 'insert_space_after_opening_angle_bracket_in_type_parameters' 'Z' @450 
+ - public 'insert_space_after_opening_bracket_in_array_allocation_expression' 'Z' @451 
+ - public 'insert_space_after_opening_bracket_in_array_reference' 'Z' @452 
+ - public 'insert_space_after_opening_brace_in_array_initializer' 'Z' @453 
+ - public 'insert_space_after_opening_paren_in_annotation' 'Z' @454 
+ - public 'insert_space_after_opening_paren_in_cast' 'Z' @455 
+ - public 'insert_space_after_opening_paren_in_catch' 'Z' @456 
+ - public 'insert_space_after_opening_paren_in_constructor_declaration' 'Z' @457 
+ - public 'insert_space_after_opening_paren_in_enum_constant' 'Z' @458 
+ - public 'insert_space_after_opening_paren_in_for' 'Z' @459 
+ - public 'insert_space_after_opening_paren_in_if' 'Z' @460 
+ - public 'insert_space_after_opening_paren_in_method_declaration' 'Z' @461 
+ - public 'insert_space_after_opening_paren_in_method_invocation' 'Z' @462 
+ - public 'insert_space_after_opening_paren_in_parenthesized_expression' 'Z' @463 
+ - public 'insert_space_after_opening_paren_in_record_declaration' 'Z' @464 
+ - public 'insert_space_after_opening_paren_in_switch' 'Z' @465 
+ - public 'insert_space_after_opening_paren_in_synchronized' 'Z' @466 
+ - public 'insert_space_after_opening_paren_in_try' 'Z' @467 
+ - public 'insert_space_after_opening_paren_in_while' 'Z' @468 
+ - public 'insert_space_after_postfix_operator' 'Z' @469 
+ - public 'insert_space_after_prefix_operator' 'Z' @470 
+ - public 'insert_space_after_question_in_conditional' 'Z' @471 
+ - public 'insert_space_after_question_in_wilcard' 'Z' @472 
+ - public 'insert_space_after_semicolon_in_for' 'Z' @473 
+ - public 'insert_space_after_semicolon_in_try_resources' 'Z' @474 
+ - public 'insert_space_after_unary_operator' 'Z' @475 
+ - public 'insert_space_before_and_in_type_parameter' 'Z' @476 
+ - public 'insert_space_before_arrow_in_switch_case' 'Z' @477 
+ - public 'insert_space_before_arrow_in_switch_default' 'Z' @478 
+ - public 'insert_space_before_at_in_annotation_type_declaration' 'Z' @479 
+ - public 'insert_space_before_assignment_operator' 'Z' @480 
+ - public 'insert_space_before_multiplicative_operator' 'Z' @481 
+ - public 'insert_space_before_additive_operator' 'Z' @482 
+ - public 'insert_space_before_string_concatenation' 'Z' @483 
+ - public 'insert_space_before_shift_operator' 'Z' @484 
+ - public 'insert_space_before_relational_operator' 'Z' @485 
+ - public 'insert_space_before_bitwise_operator' 'Z' @486 
+ - public 'insert_space_before_logical_operator' 'Z' @487 
+ - public 'insert_space_before_closing_angle_bracket_in_parameterized_type_reference' 'Z' @488 
+ - public 'insert_space_before_closing_angle_bracket_in_type_arguments' 'Z' @489 
+ - public 'insert_space_before_closing_angle_bracket_in_type_parameters' 'Z' @490 
+ - public 'insert_space_before_closing_brace_in_array_initializer' 'Z' @491 
+ - public 'insert_space_before_closing_bracket_in_array_allocation_expression' 'Z' @492 
+ - public 'insert_space_before_closing_bracket_in_array_reference' 'Z' @493 
+ - public 'insert_space_before_closing_paren_in_annotation' 'Z' @494 
+ - public 'insert_space_before_closing_paren_in_cast' 'Z' @495 
+ - public 'insert_space_before_closing_paren_in_catch' 'Z' @496 
+ - public 'insert_space_before_closing_paren_in_constructor_declaration' 'Z' @497 
+ - public 'insert_space_before_closing_paren_in_enum_constant' 'Z' @498 
+ - public 'insert_space_before_closing_paren_in_for' 'Z' @499 
+ - public 'insert_space_before_closing_paren_in_if' 'Z' @500 
+ - public 'insert_space_before_closing_paren_in_method_declaration' 'Z' @501 
+ - public 'insert_space_before_closing_paren_in_method_invocation' 'Z' @502 
+ - public 'insert_space_before_closing_paren_in_parenthesized_expression' 'Z' @503 
+ - public 'insert_space_before_closing_paren_in_record_declaration' 'Z' @504 
+ - public 'insert_space_before_closing_paren_in_switch' 'Z' @505 
+ - public 'insert_space_before_closing_paren_in_synchronized' 'Z' @506 
+ - public 'insert_space_before_closing_paren_in_try' 'Z' @507 
+ - public 'insert_space_before_closing_paren_in_while' 'Z' @508 
+ - public 'insert_space_before_colon_in_assert' 'Z' @509 
+ - public 'insert_space_before_colon_in_case' 'Z' @510 
+ - public 'insert_space_before_colon_in_conditional' 'Z' @511 
+ - public 'insert_space_before_colon_in_default' 'Z' @512 
+ - public 'insert_space_before_colon_in_for' 'Z' @513 
+ - public 'insert_space_before_colon_in_labeled_statement' 'Z' @514 
+ - public 'insert_space_before_comma_in_allocation_expression' 'Z' @515 
+ - public 'insert_space_before_comma_in_annotation' 'Z' @516 
+ - public 'insert_space_before_comma_in_array_initializer' 'Z' @517 
+ - public 'insert_space_before_comma_in_constructor_declaration_parameters' 'Z' @518 
+ - public 'insert_space_before_comma_in_constructor_declaration_throws' 'Z' @519 
+ - public 'insert_space_before_comma_in_enum_constant_arguments' 'Z' @520 
+ - public 'insert_space_before_comma_in_enum_declarations' 'Z' @521 
+ - public 'insert_space_before_comma_in_explicit_constructor_call_arguments' 'Z' @522 
+ - public 'insert_space_before_comma_in_for_increments' 'Z' @523 
+ - public 'insert_space_before_comma_in_for_inits' 'Z' @524 
+ - public 'insert_space_before_comma_in_method_invocation_arguments' 'Z' @525 
+ - public 'insert_space_before_comma_in_method_declaration_parameters' 'Z' @526 
+ - public 'insert_space_before_comma_in_method_declaration_throws' 'Z' @527 
+ - public 'insert_space_before_comma_in_multiple_field_declarations' 'Z' @528 
+ - public 'insert_space_before_comma_in_multiple_local_declarations' 'Z' @529 
+ - public 'insert_space_before_comma_in_parameterized_type_reference' 'Z' @530 
+ - public 'insert_space_before_comma_in_permitted_types' 'Z' @531 
+ - public 'insert_space_before_comma_in_record_components' 'Z' @532 
+ - public 'insert_space_before_comma_in_superinterfaces' 'Z' @533 
+ - public 'insert_space_before_comma_in_switch_case_expressions' 'Z' @534 
+ - public 'insert_space_before_comma_in_type_arguments' 'Z' @535 
+ - public 'insert_space_before_comma_in_type_parameters' 'Z' @536 
+ - public 'insert_space_before_ellipsis' 'Z' @537 
+ - public 'insert_space_before_lambda_arrow' 'Z' @538 
+ - public 'insert_space_before_parenthesized_expression_in_return' 'Z' @539 
+ - public 'insert_space_before_parenthesized_expression_in_throw' 'Z' @540 
+ - public 'insert_space_before_question_in_wilcard' 'Z' @541 
+ - public 'insert_space_before_opening_angle_bracket_in_parameterized_type_reference' 'Z' @542 
+ - public 'insert_space_before_opening_angle_bracket_in_type_arguments' 'Z' @543 
+ - public 'insert_space_before_opening_angle_bracket_in_type_parameters' 'Z' @544 
+ - public 'insert_space_before_opening_brace_in_annotation_type_declaration' 'Z' @545 
+ - public 'insert_space_before_opening_brace_in_anonymous_type_declaration' 'Z' @546 
+ - public 'insert_space_before_opening_brace_in_array_initializer' 'Z' @547 
+ - public 'insert_space_before_opening_brace_in_block' 'Z' @548 
+ - public 'insert_space_before_opening_brace_in_constructor_declaration' 'Z' @549 
+ - public 'insert_space_before_opening_brace_in_enum_constant' 'Z' @550 
+ - public 'insert_space_before_opening_brace_in_enum_declaration' 'Z' @551 
+ - public 'insert_space_before_opening_brace_in_method_declaration' 'Z' @552 
+ - public 'insert_space_before_opening_brace_in_record_constructor' 'Z' @553 
+ - public 'insert_space_before_opening_brace_in_record_declaration' 'Z' @554 
+ - public 'insert_space_before_opening_brace_in_type_declaration' 'Z' @555 
+ - public 'insert_space_before_opening_bracket_in_array_allocation_expression' 'Z' @556 
+ - public 'insert_space_before_opening_bracket_in_array_reference' 'Z' @557 
+ - public 'insert_space_before_opening_bracket_in_array_type_reference' 'Z' @558 
+ - public 'insert_space_before_opening_paren_in_annotation' 'Z' @559 
+ - public 'insert_space_before_opening_paren_in_annotation_type_member_declaration' 'Z' @560 
+ - public 'insert_space_before_opening_paren_in_catch' 'Z' @561 
+ - public 'insert_space_before_opening_paren_in_constructor_declaration' 'Z' @562 
+ - public 'insert_space_before_opening_paren_in_enum_constant' 'Z' @563 
+ - public 'insert_space_before_opening_paren_in_for' 'Z' @564 
+ - public 'insert_space_before_opening_paren_in_if' 'Z' @565 
+ - public 'insert_space_before_opening_paren_in_method_invocation' 'Z' @566 
+ - public 'insert_space_before_opening_paren_in_method_declaration' 'Z' @567 
+ - public 'insert_space_before_opening_paren_in_record_declaration' 'Z' @568 
+ - public 'insert_space_before_opening_paren_in_switch' 'Z' @569 
+ - public 'insert_space_before_opening_paren_in_try' 'Z' @570 
+ - public 'insert_space_before_opening_brace_in_switch' 'Z' @571 
+ - public 'insert_space_before_opening_paren_in_synchronized' 'Z' @572 
+ - public 'insert_space_before_opening_paren_in_parenthesized_expression' 'Z' @573 
+ - public 'insert_space_before_opening_paren_in_while' 'Z' @574 
+ - public 'insert_space_before_postfix_operator' 'Z' @575 
+ - public 'insert_space_before_prefix_operator' 'Z' @576 
+ - public 'insert_space_before_question_in_conditional' 'Z' @577 
+ - public 'insert_space_before_semicolon' 'Z' @578 
+ - public 'insert_space_before_semicolon_in_for' 'Z' @579 
+ - public 'insert_space_before_semicolon_in_try_resources' 'Z' @580 
+ - public 'insert_space_before_unary_operator' 'Z' @581 
+ - public 'insert_space_between_brackets_in_array_type_reference' 'Z' @582 
+ - public 'insert_space_between_empty_braces_in_array_initializer' 'Z' @583 
+ - public 'insert_space_between_empty_brackets_in_array_allocation_expression' 'Z' @584 
+ - public 'insert_space_between_empty_parens_in_annotation_type_member_declaration' 'Z' @585 
+ - public 'insert_space_between_empty_parens_in_constructor_declaration' 'Z' @586 
+ - public 'insert_space_between_empty_parens_in_enum_constant' 'Z' @587 
+ - public 'insert_space_between_empty_parens_in_method_declaration' 'Z' @588 
+ - public 'insert_space_between_empty_parens_in_method_invocation' 'Z' @589 
+ - public 'compact_else_if' 'Z' @590 
+ - public 'keep_guardian_clause_on_one_line' 'Z' @591 
+ - public 'keep_else_statement_on_same_line' 'Z' @592 
+ - public 'keep_empty_array_initializer_on_one_line' 'Z' @593 
+ - public 'keep_simple_if_on_one_line' 'Z' @594 
+ - public 'keep_then_statement_on_same_line' 'Z' @595 
+ - public 'keep_simple_for_body_on_same_line' 'Z' @596 
+ - public 'keep_simple_while_body_on_same_line' 'Z' @597 
+ - public 'keep_simple_do_while_body_on_same_line' 'Z' @598 
+ - public 'never_indent_block_comments_on_first_column' 'Z' @599 
+ - public 'never_indent_line_comments_on_first_column' 'Z' @600 
+ - public 'join_wrapped_lines' 'Z' @601 
+ - public 'join_lines_in_comments' 'Z' @602 
+ - public 'join_line_comments' 'Z' @603 
+ - public 'put_empty_statement_on_new_line' 'Z' @604 
+ - public 'use_tabs_only_for_leading_indentations' 'Z' @605 
+ - public 'wrap_before_multiplicative_operator' 'Z' @606 
+ - public 'wrap_before_additive_operator' 'Z' @607 
+ - public 'wrap_before_assertion_message_operator' 'Z' @608 
+ - public 'wrap_before_string_concatenation' 'Z' @609 
+ - public 'wrap_before_shift_operator' 'Z' @610 
+ - public 'wrap_before_relational_operator' 'Z' @611 
+ - public 'wrap_before_bitwise_operator' 'Z' @612 
+ - public 'wrap_before_logical_operator' 'Z' @613 
+ - public 'wrap_before_or_operator_multicatch' 'Z' @614 
+ - public 'wrap_before_conditional_operator' 'Z' @615 
+ - public 'wrap_before_assignment_operator' 'Z' @616 
+ - public 'wrap_before_switch_case_arrow_operator' 'Z' @617 
+ - public 'wrap_outer_expressions_when_nested' 'Z' @618 
+ - public 'brace_position_for_annotation_type_declaration' 'Ljava/lang/String;' @620 
+ - public 'brace_position_for_anonymous_type_declaration' 'Ljava/lang/String;' @624 
+ - public 'brace_position_for_array_initializer' 'Ljava/lang/String;' @628 
+ - public 'brace_position_for_block' 'Ljava/lang/String;' @632 
+ - public 'brace_position_for_block_in_case' 'Ljava/lang/String;' @636 
+ - public 'brace_position_for_block_in_case_after_arrow' 'Ljava/lang/String;' @640 
+ - public 'brace_position_for_constructor_declaration' 'Ljava/lang/String;' @644 
+ - public 'brace_position_for_enum_constant' 'Ljava/lang/String;' @648 
+ - public 'brace_position_for_enum_declaration' 'Ljava/lang/String;' @652 
+ - public 'brace_position_for_lambda_body' 'Ljava/lang/String;' @656 
+ - public 'brace_position_for_method_declaration' 'Ljava/lang/String;' @660 
+ - public 'brace_position_for_type_declaration' 'Ljava/lang/String;' @664 
+ - public 'brace_position_for_record_constructor' 'Ljava/lang/String;' @668 
+ - public 'brace_position_for_record_declaration' 'Ljava/lang/String;' @672 
+ - public 'brace_position_for_switch' 'Ljava/lang/String;' @676 
+ - public 'parenthesis_positions_in_method_declaration' 'Ljava/lang/String;' @680 
+ - public 'parenthesis_positions_in_method_invocation' 'Ljava/lang/String;' @684 
+ - public 'parenthesis_positions_in_enum_constant_declaration' 'Ljava/lang/String;' @688 
+ - public 'parenthesis_positions_in_record_declaration' 'Ljava/lang/String;' @692 
+ - public 'parenthesis_positions_in_if_while_statement' 'Ljava/lang/String;' @696 
+ - public 'parenthesis_positions_in_for_statement' 'Ljava/lang/String;' @700 
+ - public 'parenthesis_positions_in_switch_statement' 'Ljava/lang/String;' @704 
+ - public 'parenthesis_positions_in_try_clause' 'Ljava/lang/String;' @708 
+ - public 'parenthesis_positions_in_catch_clause' 'Ljava/lang/String;' @712 
+ - public 'parenthesis_positions_in_annotation' 'Ljava/lang/String;' @716 
+ - public 'parenthesis_positions_in_lambda_declaration' 'Ljava/lang/String;' @720 
+ - public 'disabling_tag' '[C' @724 
+ - public 'enabling_tag' '[C' @728 
+ - public 'keep_loop_body_block_on_one_line' 'Ljava/lang/String;' @732 
+ - public 'keep_if_then_body_block_on_one_line' 'Ljava/lang/String;' @736 
+ - public 'keep_switch_body_block_on_one_line' 'Ljava/lang/String;' @740 
+ - public 'keep_switch_case_with_arrow_on_one_line' 'Ljava/lang/String;' @744 
+ - public 'keep_code_block_on_one_line' 'Ljava/lang/String;' @748 
+ - public 'keep_lambda_body_block_on_one_line' 'Ljava/lang/String;' @752 
+ - public 'keep_method_body_on_one_line' 'Ljava/lang/String;' @756 
+ - public 'keep_type_declaration_on_one_line' 'Ljava/lang/String;' @760 
+ - public 'keep_anonymous_type_declaration_on_one_line' 'Ljava/lang/String;' @764 
+ - public 'keep_enum_declaration_on_one_line' 'Ljava/lang/String;' @768 
+ - public 'keep_enum_constant_declaration_on_one_line' 'Ljava/lang/String;' @772 
+ - public 'keep_annotation_declaration_on_one_line' 'Ljava/lang/String;' @776 
+ - public 'keep_record_declaration_on_one_line' 'Ljava/lang/String;' @780 
+ - public 'keep_record_constructor_on_one_line' 'Ljava/lang/String;' @784 
+ - public 'line_separator' 'Ljava/lang/String;' @788 
+ - non-static oop maps: 620-788 
+stack at sp + 7 slots: 0x0000009ec8fff5b0 is pointing into the stack for thread: 0x000001a4146ad540
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x000001a477be5f40, length=60, elements={
+0x000001a41213ce70, 0x000001a414694760, 0x000001a46c1fdf60, 0x000001a414696490,
+0x000001a414699610, 0x000001a41469ea20, 0x000001a4146a9cc0, 0x000001a4146acea0,
+0x000001a4146ad540, 0x000001a41465f4e0, 0x000001a46d6e3de0, 0x000001a473287a40,
+0x000001a46eae49a0, 0x000001a46e7c60d0, 0x000001a46e7c7310, 0x000001a4737fa080,
+0x000001a473454950, 0x000001a47384acd0, 0x000001a473848570, 0x000001a47384a640,
+0x000001a473849920, 0x000001a475b69e40, 0x000001a475b6a4d0, 0x000001a475b6ab60,
+0x000001a475b6b1f0, 0x000001a475b6b880, 0x000001a475b697b0, 0x000001a475b6c5a0,
+0x000001a475b6d2c0, 0x000001a475b6d950, 0x000001a475b6dfe0, 0x000001a475b6bf10,
+0x000001a475b6e670, 0x000001a475b6ed00, 0x000001a475b700b0, 0x000001a475b6f390,
+0x000001a475b6fa20, 0x000001a4776878c0, 0x000001a477686ba0, 0x000001a477687230,
+0x000001a46d669ac0, 0x000001a46d66ae70, 0x000001a46d66b500, 0x000001a46d668710,
+0x000001a46d66c220, 0x000001a46d66e2f0, 0x000001a46d66e980, 0x000001a46d66f6a0,
+0x000001a477686510, 0x000001a477689300, 0x000001a477687f50, 0x000001a477688c70,
+0x000001a475b6cc30, 0x000001a475b70740, 0x000001a475b70dd0, 0x000001a46d66bb90,
+0x000001a4776885e0, 0x000001a46ea51a60, 0x000001a46ea53b30, 0x000001a46d66cf40
+}
+
+Java Threads: ( => current thread )
+  0x000001a41213ce70 JavaThread "main"                              [_thread_blocked, id=14364, stack(0x0000009ec8400000,0x0000009ec8500000) (1024K)]
+  0x000001a414694760 JavaThread "Reference Handler"          daemon [_thread_blocked, id=21008, stack(0x0000009ec8800000,0x0000009ec8900000) (1024K)]
+  0x000001a46c1fdf60 JavaThread "Finalizer"                  daemon [_thread_blocked, id=18624, stack(0x0000009ec8900000,0x0000009ec8a00000) (1024K)]
+  0x000001a414696490 JavaThread "Signal Dispatcher"          daemon [_thread_blocked, id=10288, stack(0x0000009ec8a00000,0x0000009ec8b00000) (1024K)]
+  0x000001a414699610 JavaThread "Attach Listener"            daemon [_thread_blocked, id=12028, stack(0x0000009ec8b00000,0x0000009ec8c00000) (1024K)]
+  0x000001a41469ea20 JavaThread "Service Thread"             daemon [_thread_blocked, id=18028, stack(0x0000009ec8c00000,0x0000009ec8d00000) (1024K)]
+  0x000001a4146a9cc0 JavaThread "Monitor Deflation Thread"   daemon [_thread_blocked, id=16568, stack(0x0000009ec8d00000,0x0000009ec8e00000) (1024K)]
+  0x000001a4146acea0 JavaThread "C2 CompilerThread0"         daemon [_thread_blocked, id=9928, stack(0x0000009ec8e00000,0x0000009ec8f00000) (1024K)]
+=>0x000001a4146ad540 JavaThread "C1 CompilerThread0"         daemon [_thread_in_vm, id=3876, stack(0x0000009ec8f00000,0x0000009ec9000000) (1024K)]
+  0x000001a41465f4e0 JavaThread "Common-Cleaner"             daemon [_thread_blocked, id=2864, stack(0x0000009ec9000000,0x0000009ec9100000) (1024K)]
+  0x000001a46d6e3de0 JavaThread "Notification Thread"        daemon [_thread_blocked, id=21132, stack(0x0000009ec9200000,0x0000009ec9300000) (1024K)]
+  0x000001a473287a40 JavaThread "Active Thread: Equinox Container: 092af0db-9be1-4394-bd4c-d5123ad8e6ff"        [_thread_blocked, id=19608, stack(0x0000009ec9a00000,0x0000009ec9b00000) (1024K)]
+  0x000001a46eae49a0 JavaThread "Refresh Thread: Equinox Container: 092af0db-9be1-4394-bd4c-d5123ad8e6ff" daemon [_thread_blocked, id=14524, stack(0x0000009ec9b00000,0x0000009ec9c00000) (1024K)]
+  0x000001a46e7c60d0 JavaThread "Framework Event Dispatcher: Equinox Container: 092af0db-9be1-4394-bd4c-d5123ad8e6ff" daemon [_thread_blocked, id=21444, stack(0x0000009ec9d00000,0x0000009ec9e00000) (1024K)]
+  0x000001a46e7c7310 JavaThread "Start Level: Equinox Container: 092af0db-9be1-4394-bd4c-d5123ad8e6ff" daemon [_thread_blocked, id=2232, stack(0x0000009ec9e00000,0x0000009ec9f00000) (1024K)]
+  0x000001a4737fa080 JavaThread "Bundle File Closer"         daemon [_thread_blocked, id=20732, stack(0x0000009eca100000,0x0000009eca200000) (1024K)]
+  0x000001a473454950 JavaThread "SCR Component Actor"        daemon [_thread_blocked, id=3708, stack(0x0000009eca200000,0x0000009eca300000) (1024K)]
+  0x000001a47384acd0 JavaThread "Worker-JM"                         [_thread_blocked, id=2984, stack(0x0000009eca400000,0x0000009eca500000) (1024K)]
+  0x000001a473848570 JavaThread "JNA Cleaner"                daemon [_thread_blocked, id=10160, stack(0x0000009eca500000,0x0000009eca600000) (1024K)]
+  0x000001a47384a640 JavaThread "Java indexing"              daemon [_thread_blocked, id=10212, stack(0x0000009eca800000,0x0000009eca900000) (1024K)]
+  0x000001a473849920 JavaThread "Worker-3"                          [_thread_blocked, id=20708, stack(0x0000009ecad00000,0x0000009ecae00000) (1024K)]
+  0x000001a475b69e40 JavaThread "Thread-2"                   daemon [_thread_in_native, id=3812, stack(0x0000009ecae00000,0x0000009ecaf00000) (1024K)]
+  0x000001a475b6a4d0 JavaThread "Thread-3"                   daemon [_thread_in_native, id=2556, stack(0x0000009ecaf00000,0x0000009ecb000000) (1024K)]
+  0x000001a475b6ab60 JavaThread "Thread-4"                   daemon [_thread_in_native, id=11228, stack(0x0000009ecb000000,0x0000009ecb100000) (1024K)]
+  0x000001a475b6b1f0 JavaThread "Thread-5"                   daemon [_thread_in_native, id=14396, stack(0x0000009ecb100000,0x0000009ecb200000) (1024K)]
+  0x000001a475b6b880 JavaThread "Thread-6"                   daemon [_thread_in_native, id=6424, stack(0x0000009ecb200000,0x0000009ecb300000) (1024K)]
+  0x000001a475b697b0 JavaThread "Thread-7"                   daemon [_thread_in_native, id=19140, stack(0x0000009ecb300000,0x0000009ecb400000) (1024K)]
+  0x000001a475b6c5a0 JavaThread "Thread-8"                   daemon [_thread_in_native, id=15144, stack(0x0000009ecb400000,0x0000009ecb500000) (1024K)]
+  0x000001a475b6d2c0 JavaThread "Thread-9"                   daemon [_thread_in_native, id=7180, stack(0x0000009ecb500000,0x0000009ecb600000) (1024K)]
+  0x000001a475b6d950 JavaThread "Thread-10"                  daemon [_thread_in_native, id=9588, stack(0x0000009ecb600000,0x0000009ecb700000) (1024K)]
+  0x000001a475b6dfe0 JavaThread "Thread-11"                  daemon [_thread_in_native, id=16184, stack(0x0000009ecb700000,0x0000009ecb800000) (1024K)]
+  0x000001a475b6bf10 JavaThread "Thread-12"                  daemon [_thread_in_native, id=6468, stack(0x0000009ecb800000,0x0000009ecb900000) (1024K)]
+  0x000001a475b6e670 JavaThread "Thread-13"                  daemon [_thread_in_native, id=20312, stack(0x0000009ecb900000,0x0000009ecba00000) (1024K)]
+  0x000001a475b6ed00 JavaThread "Thread-14"                  daemon [_thread_in_native, id=3792, stack(0x0000009ecba00000,0x0000009ecbb00000) (1024K)]
+  0x000001a475b700b0 JavaThread "pool-2-thread-1"                   [_thread_blocked, id=16852, stack(0x0000009ecbb00000,0x0000009ecbc00000) (1024K)]
+  0x000001a475b6f390 JavaThread "WorkspaceEventsHandler"            [_thread_blocked, id=1216, stack(0x0000009ecbd00000,0x0000009ecbe00000) (1024K)]
+  0x000001a475b6fa20 JavaThread "pool-1-thread-1"                   [_thread_blocked, id=8836, stack(0x0000009ecbe00000,0x0000009ecbf00000) (1024K)]
+  0x000001a4776878c0 JavaThread "ForkJoinPool.commonPool-worker-4" daemon [_thread_blocked, id=1440, stack(0x0000009ecc500000,0x0000009ecc600000) (1024K)]
+  0x000001a477686ba0 JavaThread "ForkJoinPool.commonPool-worker-5" daemon [_thread_blocked, id=2884, stack(0x0000009ecc600000,0x0000009ecc700000) (1024K)]
+  0x000001a477687230 JavaThread "ForkJoinPool.commonPool-worker-9" daemon [_thread_blocked, id=7620, stack(0x0000009ecca00000,0x0000009eccb00000) (1024K)]
+  0x000001a46d669ac0 JavaThread "Cleaner-0"                  daemon [_thread_blocked, id=1204, stack(0x0000009eccb00000,0x0000009eccc00000) (1024K)]
+  0x000001a46d66ae70 JavaThread "Worker-6"                          [_thread_blocked, id=4996, stack(0x0000009ec8100000,0x0000009ec8200000) (1024K)]
+  0x000001a46d66b500 JavaThread "Compiler Source File Reader" daemon [_thread_blocked, id=8468, stack(0x0000009ec8300000,0x0000009ec8400000) (1024K)]
+  0x000001a46d668710 JavaThread "Compiler Source File Reader" daemon [_thread_blocked, id=1908, stack(0x0000009ec9300000,0x0000009ec9400000) (1024K)]
+  0x000001a46d66c220 JavaThread "Compiler Source File Reader" daemon [_thread_blocked, id=15396, stack(0x0000009ec8200000,0x0000009ec8300000) (1024K)]
+  0x000001a46d66e2f0 JavaThread "Compiler Source File Reader" daemon [_thread_blocked, id=11624, stack(0x0000009eca300000,0x0000009eca400000) (1024K)]
+  0x000001a46d66e980 JavaThread "Compiler Source File Reader" daemon [_thread_blocked, id=16832, stack(0x0000009eca600000,0x0000009eca700000) (1024K)]
+  0x000001a46d66f6a0 JavaThread "Compiler Source File Reader" daemon [_thread_blocked, id=6040, stack(0x0000009eca900000,0x0000009ecaa00000) (1024K)]
+  0x000001a477686510 JavaThread "Compiler Source File Reader" daemon [_thread_blocked, id=14244, stack(0x0000009ecaa00000,0x0000009ecab00000) (1024K)]
+  0x000001a477689300 JavaThread "Compiler Source File Reader" daemon [_thread_blocked, id=5336, stack(0x0000009ecab00000,0x0000009ecac00000) (1024K)]
+  0x000001a477687f50 JavaThread "Compiler Source File Reader" daemon [_thread_blocked, id=4104, stack(0x0000009ecac00000,0x0000009ecad00000) (1024K)]
+  0x000001a477688c70 JavaThread "Compiler Source File Reader" daemon [_thread_blocked, id=17904, stack(0x0000009ecbc00000,0x0000009ecbd00000) (1024K)]
+  0x000001a475b6cc30 JavaThread "Worker-8"                          [_thread_blocked, id=9172, stack(0x0000009ec9100000,0x0000009ec9200000) (1024K)]
+  0x000001a475b70740 JavaThread "Compiler Processing Task"   daemon [_thread_blocked, id=13896, stack(0x0000009eca700000,0x0000009eca800000) (1024K)]
+  0x000001a475b70dd0 JavaThread "ForkJoinPool.commonPool-worker-10" daemon [_thread_blocked, id=7784, stack(0x0000009ecbf00000,0x0000009ecc000000) (1024K)]
+  0x000001a46d66bb90 JavaThread "ForkJoinPool.commonPool-worker-11" daemon [_thread_blocked, id=8852, stack(0x0000009ecc000000,0x0000009ecc100000) (1024K)]
+  0x000001a4776885e0 JavaThread "Worker-9"                          [_thread_blocked, id=6208, stack(0x0000009ecc100000,0x0000009ecc200000) (1024K)]
+  0x000001a46ea51a60 JavaThread "ForkJoinPool.commonPool-worker-12" daemon [_thread_blocked, id=11508, stack(0x0000009ecc300000,0x0000009ecc400000) (1024K)]
+  0x000001a46ea53b30 JavaThread "Worker-10"                         [_thread_blocked, id=316, stack(0x0000009ecc400000,0x0000009ecc500000) (1024K)]
+  0x000001a46d66cf40 JavaThread "pool-1-thread-5"                   [_thread_blocked, id=8764, stack(0x0000009ecc200000,0x0000009ecc300000) (1024K)]
+Total: 60
+
+Other Threads:
+  0x000001a46c1e5490 VMThread "VM Thread"                           [id=20980, stack(0x0000009ec8700000,0x0000009ec8800000) (1024K)]
+  0x000001a46c0dca10 WatcherThread "VM Periodic Task Thread"        [id=18300, stack(0x0000009ec8600000,0x0000009ec8700000) (1024K)]
+  0x000001a41460f6e0 WorkerThread "GC Thread#0"                     [id=15668, stack(0x0000009ec8500000,0x0000009ec8600000) (1024K)]
+  0x000001a46e665560 WorkerThread "GC Thread#1"                     [id=11888, stack(0x0000009ec9400000,0x0000009ec9500000) (1024K)]
+  0x000001a46e7d6d70 WorkerThread "GC Thread#2"                     [id=15472, stack(0x0000009ec9500000,0x0000009ec9600000) (1024K)]
+  0x000001a473201190 WorkerThread "GC Thread#3"                     [id=6440, stack(0x0000009ec9600000,0x0000009ec9700000) (1024K)]
+  0x000001a473201530 WorkerThread "GC Thread#4"                     [id=11584, stack(0x0000009ec9700000,0x0000009ec9800000) (1024K)]
+  0x000001a4732018d0 WorkerThread "GC Thread#5"                     [id=8968, stack(0x0000009ec9800000,0x0000009ec9900000) (1024K)]
+  0x000001a473201c70 WorkerThread "GC Thread#6"                     [id=5860, stack(0x0000009ec9900000,0x0000009ec9a00000) (1024K)]
+  0x000001a46eb46f60 WorkerThread "GC Thread#7"                     [id=13820, stack(0x0000009ec9c00000,0x0000009ec9d00000) (1024K)]
+  0x000001a473455a20 WorkerThread "GC Thread#8"                     [id=13048, stack(0x0000009ec9f00000,0x0000009eca000000) (1024K)]
+  0x000001a4731706f0 WorkerThread "GC Thread#9"                     [id=10468, stack(0x0000009eca000000,0x0000009eca100000) (1024K)]
+Total: 12
+
+Threads with active compile tasks:
+C1 CompilerThread0  1383083 23118       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7af588::<init> (10 bytes)
+Total: 1
+
+VM state: not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000080000000, size: 2048 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x000001a42b000000-0x000001a42bba0000-0x000001a42bba0000), size 12189696, SharedBaseAddress: 0x000001a42b000000, ArchiveRelocationMode: 1.
+Compressed class space mapped at: 0x000001a42c000000-0x000001a46c000000, reserved size: 1073741824
+Narrow klass base: 0x000001a42b000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+
+GC Precious Log:
+ CardTable entry size: 512
+ CPUs: 12 total, 12 available
+ Memory: 16255M
+ Large Page Support: Disabled
+ NUMA Support: Disabled
+ Compressed Oops: Enabled (32-bit)
+ Alignments: Space 512K, Generation 512K, Heap 2M
+ Heap Min Capacity: 100M
+ Heap Initial Capacity: 100M
+ Heap Max Capacity: 2G
+ Pre-touch: Disabled
+ Parallel Workers: 10
+
+Heap:
+ PSYoungGen      total 4608K, used 3275K [0x00000000d5580000, 0x00000000d5b00000, 0x0000000100000000)
+  eden space 4096K, 73% used [0x00000000d5580000,0x00000000d5872f60,0x00000000d5980000)
+  from space 512K, 50% used [0x00000000d5a00000,0x00000000d5a40000,0x00000000d5a80000)
+  to   space 512K, 0% used [0x00000000d5a80000,0x00000000d5a80000,0x00000000d5b00000)
+ ParOldGen       total 770048K, used 769542K [0x0000000080000000, 0x00000000af000000, 0x00000000d5580000)
+  object space 770048K, 99% used [0x0000000080000000,0x00000000aef81b20,0x00000000af000000)
+ Metaspace       used 86204K, committed 87744K, reserved 1179648K
+  class space    used 8597K, committed 9280K, reserved 1048576K
+
+Card table byte_map: [0x000001a413f90000,0x000001a4143a0000] _byte_map_base: 0x000001a413b90000
+
+Marking Bits: (ParMarkBitMap*) 0x00007ffba375a340
+ Begin Bits: [0x000001a426a90000, 0x000001a428a90000)
+ End Bits:   [0x000001a428a90000, 0x000001a42aa90000)
+
+Polling page: 0x000001a412400000
+
+Metaspace:
+
+Usage:
+  Non-class:     75.79 MB used.
+      Class:      8.40 MB used.
+       Both:     84.18 MB used.
+
+Virtual space:
+  Non-class space:      128.00 MB reserved,      76.62 MB ( 60%) committed,  2 nodes.
+      Class space:        1.00 GB reserved,       9.06 MB ( <1%) committed,  1 nodes.
+             Both:        1.12 GB reserved,      85.69 MB (  7%) committed. 
+
+Chunk freelists:
+   Non-Class:  2.80 MB
+       Class:  6.94 MB
+        Both:  9.74 MB
+
+MaxMetaspaceSize: unlimited
+CompressedClassSpaceSize: 1.00 GB
+Initial GC threshold: 21.00 MB
+Current GC threshold: 142.00 MB
+CDS: on
+ - commit_granule_bytes: 65536.
+ - commit_granule_words: 8192.
+ - virtual_space_node_default_size: 8388608.
+ - enlarge_chunks_in_place: 1.
+ - use_allocation_guard: 0.
+
+
+Internal statistics:
+
+num_allocs_failed_limit: 11.
+num_arena_births: 1606.
+num_arena_deaths: 14.
+num_vsnodes_births: 3.
+num_vsnodes_deaths: 0.
+num_space_committed: 1371.
+num_space_uncommitted: 0.
+num_chunks_returned_to_freelist: 25.
+num_chunks_taken_from_freelist: 5780.
+num_chunk_merges: 15.
+num_chunk_splits: 3469.
+num_chunks_enlarged: 1896.
+num_inconsistent_stats: 0.
+
+CodeHeap 'non-profiled nmethods': size=120000Kb used=22893Kb max_used=25034Kb free=97106Kb
+ bounds [0x000001a41f2b0000, 0x000001a420b30000, 0x000001a4267e0000]
+CodeHeap 'profiled nmethods': size=120000Kb used=36310Kb max_used=48863Kb free=83690Kb
+ bounds [0x000001a4177e0000, 0x000001a41a7a0000, 0x000001a41ed10000]
+CodeHeap 'non-nmethods': size=5760Kb used=1513Kb max_used=1604Kb free=4246Kb
+ bounds [0x000001a41ed10000, 0x000001a41ef80000, 0x000001a41f2b0000]
+CodeCache: size=245760Kb, used=60716Kb, max_used=75501Kb, free=185042Kb
+ total_blobs=16351, nmethods=15521, adapters=733, full_count=0
+Compilation: enabled, stopped_count=0, restarted_count=0
+
+Compilation events (20 events):
+Event: 1382.994 Thread 0x000001a4146ad540 nmethod 23108 0x000001a417a9c910 code [0x000001a417a9caa0, 0x000001a417a9cbb0]
+Event: 1382.994 Thread 0x000001a4146ad540 23109       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7aae88::<init> (10 bytes)
+Event: 1382.994 Thread 0x000001a4146ad540 nmethod 23109 0x000001a41808cc90 code [0x000001a41808ce40, 0x000001a41808cfc8]
+Event: 1382.994 Thread 0x000001a4146ad540 23110       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7aae88::accept (9 bytes)
+Event: 1382.994 Thread 0x000001a4146ad540 nmethod 23110 0x000001a4180ba810 code [0x000001a4180ba9c0, 0x000001a4180bab38]
+Event: 1382.994 Thread 0x000001a4146ad540 23111       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions::lambda$7 (7 bytes)
+Event: 1382.995 Thread 0x000001a4146ad540 nmethod 23111 0x000001a417a9e590 code [0x000001a417a9e720, 0x000001a417a9e830]
+Event: 1382.995 Thread 0x000001a4146ad540 23112       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7ab0c0::<init> (10 bytes)
+Event: 1382.995 Thread 0x000001a4146ad540 nmethod 23112 0x000001a4180e5990 code [0x000001a4180e5b40, 0x000001a4180e5cc8]
+Event: 1382.995 Thread 0x000001a4146ad540 23113       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7ab0c0::accept (9 bytes)
+Event: 1382.995 Thread 0x000001a4146ad540 nmethod 23113 0x000001a41813bb10 code [0x000001a41813bcc0, 0x000001a41813be38]
+Event: 1382.995 Thread 0x000001a4146ad540 23114       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions::lambda$8 (7 bytes)
+Event: 1382.995 Thread 0x000001a4146ad540 nmethod 23114 0x000001a417af2190 code [0x000001a417af2320, 0x000001a417af2430]
+Event: 1382.995 Thread 0x000001a4146ad540 23115       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7ab2f8::<init> (10 bytes)
+Event: 1382.995 Thread 0x000001a4146ad540 nmethod 23115 0x000001a4181b6610 code [0x000001a4181b67c0, 0x000001a4181b6948]
+Event: 1382.995 Thread 0x000001a4146ad540 23116       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7ab2f8::accept (9 bytes)
+Event: 1382.995 Thread 0x000001a4146ad540 nmethod 23116 0x000001a4181f6790 code [0x000001a4181f6940, 0x000001a4181f6ab8]
+Event: 1382.995 Thread 0x000001a4146ad540 23117       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions::lambda$9 (7 bytes)
+Event: 1382.995 Thread 0x000001a4146ad540 nmethod 23117 0x000001a417b2fe90 code [0x000001a417b30020, 0x000001a417b30130]
+Event: 1382.995 Thread 0x000001a4146ad540 23118       3       org.eclipse.jdt.internal.formatter.DefaultCodeFormatterOptions$$Lambda/0x000001a42c7af588::<init> (10 bytes)
+
+GC Heap History (20 events):
+Event: 1381.470 GC heap before
+{Heap before GC invocations=5255 (full 6):
+ PSYoungGen      total 5120K, used 4608K [0x00000000d5580000, 0x00000000d5c80000, 0x0000000100000000)
+  eden space 4096K, 100% used [0x00000000d5580000,0x00000000d5980000,0x00000000d5980000)
+  from space 1024K, 50% used [0x00000000d5a80000,0x00000000d5b00000,0x00000000d5b80000)
+  to   space 1024K, 0% used [0x00000000d5b80000,0x00000000d5b80000,0x00000000d5c80000)
+ ParOldGen       total 766464K, used 766148K [0x0000000080000000, 0x00000000aec80000, 0x00000000d5580000)
+  object space 766464K, 99% used [0x0000000080000000,0x00000000aec31308,0x00000000aec80000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1381.471 GC heap after
+{Heap after GC invocations=5255 (full 6):
+ PSYoungGen      total 5120K, used 1005K [0x00000000d5580000, 0x00000000d5d80000, 0x0000000100000000)
+  eden space 4096K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000d5980000)
+  from space 1024K, 98% used [0x00000000d5b80000,0x00000000d5c7b7e0,0x00000000d5c80000)
+  to   space 2048K, 0% used [0x00000000d5980000,0x00000000d5980000,0x00000000d5b80000)
+ ParOldGen       total 766976K, used 766924K [0x0000000080000000, 0x00000000aed00000, 0x00000000d5580000)
+  object space 766976K, 99% used [0x0000000080000000,0x00000000aecf3308,0x00000000aed00000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1381.477 GC heap before
+{Heap before GC invocations=5256 (full 6):
+ PSYoungGen      total 5120K, used 5101K [0x00000000d5580000, 0x00000000d5d80000, 0x0000000100000000)
+  eden space 4096K, 100% used [0x00000000d5580000,0x00000000d5980000,0x00000000d5980000)
+  from space 1024K, 98% used [0x00000000d5b80000,0x00000000d5c7b7e0,0x00000000d5c80000)
+  to   space 2048K, 0% used [0x00000000d5980000,0x00000000d5980000,0x00000000d5b80000)
+ ParOldGen       total 766976K, used 766924K [0x0000000080000000, 0x00000000aed00000, 0x00000000d5580000)
+  object space 766976K, 99% used [0x0000000080000000,0x00000000aecf3308,0x00000000aed00000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1381.478 GC heap after
+{Heap after GC invocations=5256 (full 6):
+ PSYoungGen      total 4608K, used 384K [0x00000000d5580000, 0x00000000d5c00000, 0x0000000100000000)
+  eden space 4096K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000d5980000)
+  from space 512K, 75% used [0x00000000d5980000,0x00000000d59e0000,0x00000000d5a00000)
+  to   space 1024K, 0% used [0x00000000d5b00000,0x00000000d5b00000,0x00000000d5c00000)
+ ParOldGen       total 767488K, used 767351K [0x0000000080000000, 0x00000000aed80000, 0x00000000d5580000)
+  object space 767488K, 99% used [0x0000000080000000,0x00000000aed5dda0,0x00000000aed80000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1381.722 GC heap before
+{Heap before GC invocations=5257 (full 6):
+ PSYoungGen      total 4608K, used 4480K [0x00000000d5580000, 0x00000000d5c00000, 0x0000000100000000)
+  eden space 4096K, 100% used [0x00000000d5580000,0x00000000d5980000,0x00000000d5980000)
+  from space 512K, 75% used [0x00000000d5980000,0x00000000d59e0000,0x00000000d5a00000)
+  to   space 1024K, 0% used [0x00000000d5b00000,0x00000000d5b00000,0x00000000d5c00000)
+ ParOldGen       total 767488K, used 767351K [0x0000000080000000, 0x00000000aed80000, 0x00000000d5580000)
+  object space 767488K, 99% used [0x0000000080000000,0x00000000aed5dda0,0x00000000aed80000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1381.724 GC heap after
+{Heap after GC invocations=5257 (full 6):
+ PSYoungGen      total 4608K, used 432K [0x00000000d5580000, 0x00000000d5b80000, 0x0000000100000000)
+  eden space 4096K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000d5980000)
+  from space 512K, 84% used [0x00000000d5b00000,0x00000000d5b6c010,0x00000000d5b80000)
+  to   space 512K, 0% used [0x00000000d5980000,0x00000000d5980000,0x00000000d5a00000)
+ ParOldGen       total 767488K, used 767449K [0x0000000080000000, 0x00000000aed80000, 0x00000000d5580000)
+  object space 767488K, 99% used [0x0000000080000000,0x00000000aed767a0,0x00000000aed80000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1382.025 GC heap before
+{Heap before GC invocations=5258 (full 6):
+ PSYoungGen      total 4608K, used 4528K [0x00000000d5580000, 0x00000000d5b80000, 0x0000000100000000)
+  eden space 4096K, 100% used [0x00000000d5580000,0x00000000d5980000,0x00000000d5980000)
+  from space 512K, 84% used [0x00000000d5b00000,0x00000000d5b6c010,0x00000000d5b80000)
+  to   space 512K, 0% used [0x00000000d5980000,0x00000000d5980000,0x00000000d5a00000)
+ ParOldGen       total 767488K, used 767449K [0x0000000080000000, 0x00000000aed80000, 0x00000000d5580000)
+  object space 767488K, 99% used [0x0000000080000000,0x00000000aed767a0,0x00000000aed80000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1382.026 GC heap after
+{Heap after GC invocations=5258 (full 6):
+ PSYoungGen      total 4608K, used 512K [0x00000000d5580000, 0x00000000d5b80000, 0x0000000100000000)
+  eden space 4096K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000d5980000)
+  from space 512K, 100% used [0x00000000d5980000,0x00000000d5a00000,0x00000000d5a00000)
+  to   space 1024K, 0% used [0x00000000d5a80000,0x00000000d5a80000,0x00000000d5b80000)
+ ParOldGen       total 768000K, used 767808K [0x0000000080000000, 0x00000000aee00000, 0x00000000d5580000)
+  object space 768000K, 99% used [0x0000000080000000,0x00000000aedd00d0,0x00000000aee00000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1382.126 GC heap before
+{Heap before GC invocations=5259 (full 6):
+ PSYoungGen      total 4608K, used 4608K [0x00000000d5580000, 0x00000000d5b80000, 0x0000000100000000)
+  eden space 4096K, 100% used [0x00000000d5580000,0x00000000d5980000,0x00000000d5980000)
+  from space 512K, 100% used [0x00000000d5980000,0x00000000d5a00000,0x00000000d5a00000)
+  to   space 1024K, 0% used [0x00000000d5a80000,0x00000000d5a80000,0x00000000d5b80000)
+ ParOldGen       total 768000K, used 767808K [0x0000000080000000, 0x00000000aee00000, 0x00000000d5580000)
+  object space 768000K, 99% used [0x0000000080000000,0x00000000aedd00d0,0x00000000aee00000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1382.127 GC heap after
+{Heap after GC invocations=5259 (full 6):
+ PSYoungGen      total 5120K, used 480K [0x00000000d5580000, 0x00000000d5b80000, 0x0000000100000000)
+  eden space 4096K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000d5980000)
+  from space 1024K, 46% used [0x00000000d5a80000,0x00000000d5af8000,0x00000000d5b80000)
+  to   space 1024K, 0% used [0x00000000d5980000,0x00000000d5980000,0x00000000d5a80000)
+ ParOldGen       total 768512K, used 768296K [0x0000000080000000, 0x00000000aee80000, 0x00000000d5580000)
+  object space 768512K, 99% used [0x0000000080000000,0x00000000aee4a0d0,0x00000000aee80000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1382.247 GC heap before
+{Heap before GC invocations=5260 (full 6):
+ PSYoungGen      total 5120K, used 4576K [0x00000000d5580000, 0x00000000d5b80000, 0x0000000100000000)
+  eden space 4096K, 100% used [0x00000000d5580000,0x00000000d5980000,0x00000000d5980000)
+  from space 1024K, 46% used [0x00000000d5a80000,0x00000000d5af8000,0x00000000d5b80000)
+  to   space 1024K, 0% used [0x00000000d5980000,0x00000000d5980000,0x00000000d5a80000)
+ ParOldGen       total 768512K, used 768296K [0x0000000080000000, 0x00000000aee80000, 0x00000000d5580000)
+  object space 768512K, 99% used [0x0000000080000000,0x00000000aee4a0d0,0x00000000aee80000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1382.248 GC heap after
+{Heap after GC invocations=5260 (full 6):
+ PSYoungGen      total 5120K, used 1024K [0x00000000d5580000, 0x00000000d5c80000, 0x0000000100000000)
+  eden space 4096K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000d5980000)
+  from space 1024K, 100% used [0x00000000d5980000,0x00000000d5a80000,0x00000000d5a80000)
+  to   space 1536K, 0% used [0x00000000d5b00000,0x00000000d5b00000,0x00000000d5c80000)
+ ParOldGen       total 768512K, used 768448K [0x0000000080000000, 0x00000000aee80000, 0x00000000d5580000)
+  object space 768512K, 99% used [0x0000000080000000,0x00000000aee700d0,0x00000000aee80000)
+ Metaspace       used 86109K, committed 87616K, reserved 1179648K
+  class space    used 8588K, committed 9280K, reserved 1048576K
+}
+Event: 1382.503 GC heap before
+{Heap before GC invocations=5261 (full 6):
+ PSYoungGen      total 5120K, used 5120K [0x00000000d5580000, 0x00000000d5c80000, 0x0000000100000000)
+  eden space 4096K, 100% used [0x00000000d5580000,0x00000000d5980000,0x00000000d5980000)
+  from space 1024K, 100% used [0x00000000d5980000,0x00000000d5a80000,0x00000000d5a80000)
+  to   space 1536K, 0% used [0x00000000d5b00000,0x00000000d5b00000,0x00000000d5c80000)
+ ParOldGen       total 768512K, used 768448K [0x0000000080000000, 0x00000000aee80000, 0x00000000d5580000)
+  object space 768512K, 99% used [0x0000000080000000,0x00000000aee700d0,0x00000000aee80000)
+ Metaspace       used 86182K, committed 87680K, reserved 1179648K
+  class space    used 8597K, committed 9280K, reserved 1048576K
+}
+Event: 1382.506 GC heap after
+{Heap after GC invocations=5261 (full 6):
+ PSYoungGen      total 4608K, used 416K [0x00000000d5580000, 0x00000000d5b80000, 0x0000000100000000)
+  eden space 4096K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000d5980000)
+  from space 512K, 81% used [0x00000000d5b00000,0x00000000d5b68000,0x00000000d5b80000)
+  to   space 1024K, 0% used [0x00000000d5980000,0x00000000d5980000,0x00000000d5a80000)
+ ParOldGen       total 769536K, used 769334K [0x0000000080000000, 0x00000000aef80000, 0x00000000d5580000)
+  object space 769536K, 99% used [0x0000000080000000,0x00000000aef4db20,0x00000000aef80000)
+ Metaspace       used 86182K, committed 87680K, reserved 1179648K
+  class space    used 8597K, committed 9280K, reserved 1048576K
+}
+Event: 1382.586 GC heap before
+{Heap before GC invocations=5262 (full 6):
+ PSYoungGen      total 4608K, used 4512K [0x00000000d5580000, 0x00000000d5b80000, 0x0000000100000000)
+  eden space 4096K, 100% used [0x00000000d5580000,0x00000000d5980000,0x00000000d5980000)
+  from space 512K, 81% used [0x00000000d5b00000,0x00000000d5b68000,0x00000000d5b80000)
+  to   space 1024K, 0% used [0x00000000d5980000,0x00000000d5980000,0x00000000d5a80000)
+ ParOldGen       total 769536K, used 769334K [0x0000000080000000, 0x00000000aef80000, 0x00000000d5580000)
+  object space 769536K, 99% used [0x0000000080000000,0x00000000aef4db20,0x00000000aef80000)
+ Metaspace       used 86189K, committed 87680K, reserved 1179648K
+  class space    used 8597K, committed 9280K, reserved 1048576K
+}
+Event: 1382.587 GC heap after
+{Heap after GC invocations=5262 (full 6):
+ PSYoungGen      total 5120K, used 544K [0x00000000d5580000, 0x00000000d5b80000, 0x0000000100000000)
+  eden space 4096K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000d5980000)
+  from space 1024K, 53% used [0x00000000d5980000,0x00000000d5a08000,0x00000000d5a80000)
+  to   space 1024K, 0% used [0x00000000d5a80000,0x00000000d5a80000,0x00000000d5b80000)
+ ParOldGen       total 769536K, used 769462K [0x0000000080000000, 0x00000000aef80000, 0x00000000d5580000)
+  object space 769536K, 99% used [0x0000000080000000,0x00000000aef6db20,0x00000000aef80000)
+ Metaspace       used 86189K, committed 87680K, reserved 1179648K
+  class space    used 8597K, committed 9280K, reserved 1048576K
+}
+Event: 1382.708 GC heap before
+{Heap before GC invocations=5263 (full 6):
+ PSYoungGen      total 5120K, used 4639K [0x00000000d5580000, 0x00000000d5b80000, 0x0000000100000000)
+  eden space 4096K, 99% used [0x00000000d5580000,0x00000000d597ffe0,0x00000000d5980000)
+  from space 1024K, 53% used [0x00000000d5980000,0x00000000d5a08000,0x00000000d5a80000)
+  to   space 1024K, 0% used [0x00000000d5a80000,0x00000000d5a80000,0x00000000d5b80000)
+ ParOldGen       total 769536K, used 769462K [0x0000000080000000, 0x00000000aef80000, 0x00000000d5580000)
+  object space 769536K, 99% used [0x0000000080000000,0x00000000aef6db20,0x00000000aef80000)
+ Metaspace       used 86189K, committed 87680K, reserved 1179648K
+  class space    used 8597K, committed 9280K, reserved 1048576K
+}
+Event: 1382.709 GC heap after
+{Heap after GC invocations=5263 (full 6):
+ PSYoungGen      total 4608K, used 320K [0x00000000d5580000, 0x00000000d5b00000, 0x0000000100000000)
+  eden space 4096K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000d5980000)
+  from space 512K, 62% used [0x00000000d5a80000,0x00000000d5ad0000,0x00000000d5b00000)
+  to   space 512K, 0% used [0x00000000d5a00000,0x00000000d5a00000,0x00000000d5a80000)
+ ParOldGen       total 769536K, used 769526K [0x0000000080000000, 0x00000000aef80000, 0x00000000d5580000)
+  object space 769536K, 99% used [0x0000000080000000,0x00000000aef7db20,0x00000000aef80000)
+ Metaspace       used 86189K, committed 87680K, reserved 1179648K
+  class space    used 8597K, committed 9280K, reserved 1048576K
+}
+Event: 1382.989 GC heap before
+{Heap before GC invocations=5264 (full 6):
+ PSYoungGen      total 4608K, used 4415K [0x00000000d5580000, 0x00000000d5b00000, 0x0000000100000000)
+  eden space 4096K, 99% used [0x00000000d5580000,0x00000000d597fff8,0x00000000d5980000)
+  from space 512K, 62% used [0x00000000d5a80000,0x00000000d5ad0000,0x00000000d5b00000)
+  to   space 512K, 0% used [0x00000000d5a00000,0x00000000d5a00000,0x00000000d5a80000)
+ ParOldGen       total 769536K, used 769526K [0x0000000080000000, 0x00000000aef80000, 0x00000000d5580000)
+  object space 769536K, 99% used [0x0000000080000000,0x00000000aef7db20,0x00000000aef80000)
+ Metaspace       used 86203K, committed 87744K, reserved 1179648K
+  class space    used 8597K, committed 9280K, reserved 1048576K
+}
+Event: 1382.992 GC heap after
+{Heap after GC invocations=5264 (full 6):
+ PSYoungGen      total 4608K, used 256K [0x00000000d5580000, 0x00000000d5b00000, 0x0000000100000000)
+  eden space 4096K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000d5980000)
+  from space 512K, 50% used [0x00000000d5a00000,0x00000000d5a40000,0x00000000d5a80000)
+  to   space 512K, 0% used [0x00000000d5a80000,0x00000000d5a80000,0x00000000d5b00000)
+ ParOldGen       total 770048K, used 769542K [0x0000000080000000, 0x00000000af000000, 0x00000000d5580000)
+  object space 770048K, 99% used [0x0000000080000000,0x00000000aef81b20,0x00000000af000000)
+ Metaspace       used 86203K, committed 87744K, reserved 1179648K
+  class space    used 8597K, committed 9280K, reserved 1048576K
+}
+
+Dll operation events (12 events):
+Event: 0.007 Loaded shared library c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\java.dll
+Event: 0.061 Loaded shared library c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\zip.dll
+Event: 0.078 Loaded shared library C:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\instrument.dll
+Event: 0.082 Loaded shared library C:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\net.dll
+Event: 0.084 Loaded shared library C:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\nio.dll
+Event: 0.086 Loaded shared library C:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\zip.dll
+Event: 0.103 Loaded shared library C:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\jimage.dll
+Event: 0.174 Loaded shared library c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\verify.dll
+Event: 1.038 Loaded shared library C:\Users\aarri\AppData\Roaming\Code\User\globalStorage\redhat.java\1.45.0\config_win\org.eclipse.equinox.launcher\org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.1400.v20250801-0854\eclipse_11916.dll
+Event: 1.939 Loaded shared library C:\Users\aarri\AppData\Local\Temp\jna-92584457\jna14557549572259279817.dll
+Event: 3.327 Loaded shared library C:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\sunmscapi.dll
+Event: 3.369 Loaded shared library C:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\extnet.dll
+
+Deoptimization events (20 events):
+Event: 1382.501 Thread 0x000001a46d66bb90 Uncommon trap: trap_request=0xffffff45 fr.pc=0x000001a4208f1d90 relative=0x0000000000000150
+Event: 1382.501 Thread 0x000001a46d66bb90 Uncommon trap: reason=unstable_if action=reinterpret pc=0x000001a4208f1d90 method=org.eclipse.jdt.internal.compiler.parser.Scanner.setSource([CLorg/eclipse/jdt/internal/compiler/CompilationResult;)V @ 33 c2
+Event: 1382.501 Thread 0x000001a46d66bb90 DEOPT PACKING pc=0x000001a4208f1d90 sp=0x0000009ecc0fdc40
+Event: 1382.501 Thread 0x000001a46d66bb90 DEOPT UNPACKING pc=0x000001a41ed63aa2 sp=0x0000009ecc0fdbc0 mode 2
+Event: 1382.501 Thread 0x000001a46d66bb90 Uncommon trap: trap_request=0xffffff45 fr.pc=0x000001a420a1bad0 relative=0x0000000000000d30
+Event: 1382.501 Thread 0x000001a46d66bb90 Uncommon trap: reason=unstable_if action=reinterpret pc=0x000001a420a1bad0 method=org.eclipse.jdt.internal.compiler.parser.Parser.parse(Lorg/eclipse/jdt/internal/compiler/ast/ConstructorDeclaration;Lorg/eclipse/jdt/internal/compiler/ast/CompilationUnitDec
+Event: 1382.501 Thread 0x000001a46d66bb90 DEOPT PACKING pc=0x000001a420a1bad0 sp=0x0000009ecc0fdc20
+Event: 1382.501 Thread 0x000001a46d66bb90 DEOPT UNPACKING pc=0x000001a41ed63aa2 sp=0x0000009ecc0fdbf0 mode 2
+Event: 1382.502 Thread 0x000001a46d66bb90 Uncommon trap: trap_request=0xffffffc6 fr.pc=0x000001a4209956dc relative=0x000000000000913c
+Event: 1382.502 Thread 0x000001a46d66bb90 Uncommon trap: reason=bimorphic_or_optimized_type_check action=maybe_recompile pc=0x000001a4209956dc method=org.eclipse.jdt.internal.compiler.impl.CompilerOptions.set(Ljava/util/Map;)V @ 3 c2
+Event: 1382.502 Thread 0x000001a46d66bb90 DEOPT PACKING pc=0x000001a4209956dc sp=0x0000009ecc0fdc70
+Event: 1382.502 Thread 0x000001a46d66bb90 DEOPT UNPACKING pc=0x000001a41ed63aa2 sp=0x0000009ecc0fdc40 mode 2
+Event: 1382.506 Thread 0x000001a46d66bb90 Uncommon trap: trap_request=0xffffffc6 fr.pc=0x000001a4209956dc relative=0x000000000000913c
+Event: 1382.506 Thread 0x000001a46d66bb90 Uncommon trap: reason=bimorphic_or_optimized_type_check action=maybe_recompile pc=0x000001a4209956dc method=org.eclipse.jdt.internal.compiler.impl.CompilerOptions.set(Ljava/util/Map;)V @ 3 c2
+Event: 1382.506 Thread 0x000001a46d66bb90 DEOPT PACKING pc=0x000001a4209956dc sp=0x0000009ecc0fdc70
+Event: 1382.507 Thread 0x000001a46d66bb90 DEOPT UNPACKING pc=0x000001a41ed63aa2 sp=0x0000009ecc0fdc40 mode 2
+Event: 1382.509 Thread 0x000001a46d66bb90 Uncommon trap: trap_request=0xffffffde fr.pc=0x000001a41fc16848 relative=0x0000000000000148
+Event: 1382.509 Thread 0x000001a46d66bb90 Uncommon trap: reason=class_check action=maybe_recompile pc=0x000001a41fc16848 method=java.lang.invoke.LambdaForm$MH/0x000001a42c208000.invoke(Ljava/lang/Object;I)Ljava/lang/Object; @ 27 c2
+Event: 1382.509 Thread 0x000001a46d66bb90 DEOPT PACKING pc=0x000001a41fc16848 sp=0x0000009ecc0fece0
+Event: 1382.509 Thread 0x000001a46d66bb90 DEOPT UNPACKING pc=0x000001a41ed63aa2 sp=0x0000009ecc0fec38 mode 2
+
+Classes loaded (20 events):
+Event: 776.601 Loading class java/util/stream/Nodes$ToArrayTask$OfRef
+Event: 776.601 Loading class java/util/stream/Nodes$ToArrayTask
+Event: 776.601 Loading class java/util/stream/Nodes$ToArrayTask done
+Event: 776.601 Loading class java/util/stream/Nodes$ToArrayTask$OfRef done
+Event: 776.602 Loading class java/io/ObjectOutputStream$BlockDataOutputStream
+Event: 776.602 Loading class java/io/ObjectOutputStream$BlockDataOutputStream done
+Event: 776.602 Loading class java/io/ObjectOutputStream$HandleTable
+Event: 776.602 Loading class java/io/ObjectOutputStream$HandleTable done
+Event: 776.602 Loading class java/io/ObjectOutputStream$ReplaceTable
+Event: 776.602 Loading class java/io/ObjectOutputStream$ReplaceTable done
+Event: 849.399 Loading class java/lang/Throwable$WrappedPrintWriter
+Event: 849.399 Loading class java/lang/Throwable$PrintStreamOrWriter
+Event: 849.399 Loading class java/lang/Throwable$PrintStreamOrWriter done
+Event: 849.399 Loading class java/lang/Throwable$WrappedPrintWriter done
+Event: 911.127 Loading class java/util/stream/ReferencePipeline$15
+Event: 911.128 Loading class java/util/stream/ReferencePipeline$15 done
+Event: 911.128 Loading class java/util/stream/ReferencePipeline$15$1
+Event: 911.128 Loading class java/util/stream/ReferencePipeline$15$1 done
+Event: 1341.505 Loading class java/lang/StringLatin1$CharsSpliterator
+Event: 1341.506 Loading class java/lang/StringLatin1$CharsSpliterator done
+
+Classes unloaded (7 events):
+Event: 2.373 Thread 0x000001a46c1e5490 Unloading class 0x000001a42c1a9800 'java/lang/invoke/LambdaForm$MH+0x000001a42c1a9800'
+Event: 2.373 Thread 0x000001a46c1e5490 Unloading class 0x000001a42c1a9400 'java/lang/invoke/LambdaForm$MH+0x000001a42c1a9400'
+Event: 2.373 Thread 0x000001a46c1e5490 Unloading class 0x000001a42c1a9000 'java/lang/invoke/LambdaForm$MH+0x000001a42c1a9000'
+Event: 2.373 Thread 0x000001a46c1e5490 Unloading class 0x000001a42c1a8c00 'java/lang/invoke/LambdaForm$MH+0x000001a42c1a8c00'
+Event: 2.373 Thread 0x000001a46c1e5490 Unloading class 0x000001a42c1a8800 'java/lang/invoke/LambdaForm$BMH+0x000001a42c1a8800'
+Event: 2.373 Thread 0x000001a46c1e5490 Unloading class 0x000001a42c1a8400 'java/lang/invoke/LambdaForm$DMH+0x000001a42c1a8400'
+Event: 2.373 Thread 0x000001a46c1e5490 Unloading class 0x000001a42c1a3000 'java/lang/invoke/LambdaForm$DMH+0x000001a42c1a3000'
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (20 events):
+Event: 1331.964 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d55848a0}> (0x00000000d55848a0) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1332.018 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d56ad490}> (0x00000000d56ad490) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1333.728 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d5722d68}> (0x00000000d5722d68) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1333.780 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d55ac460}> (0x00000000d55ac460) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1335.780 Thread 0x000001a46d66cf40 Exception <a 'java/lang/ClassNotFoundException'{0x00000000d55e4bb8}: sun/net/www/protocol/jdt/Handler> (0x00000000d55e4bb8) 
+thrown [s\src\hotspot\share\classfile\systemDictionary.cpp, line 312]
+Event: 1335.780 Thread 0x000001a46d66cf40 Exception <a 'java/lang/ClassNotFoundException'{0x00000000d55e6fd0}: sun/net/www/protocol/jdt/Handler> (0x00000000d55e6fd0) 
+thrown [s\src\hotspot\share\classfile\systemDictionary.cpp, line 312]
+Event: 1335.780 Thread 0x000001a46d66cf40 Exception <a 'java/lang/ClassNotFoundException'{0x00000000d55e95b0}: sun/net/www/protocol/jdt/Handler> (0x00000000d55e95b0) 
+thrown [s\src\hotspot\share\classfile\systemDictionary.cpp, line 312]
+Event: 1335.780 Thread 0x000001a46d66cf40 Exception <a 'java/lang/ClassNotFoundException'{0x00000000d55eb620}: sun/net/www/protocol/jdt/Handler> (0x00000000d55eb620) 
+thrown [s\src\hotspot\share\classfile\systemDictionary.cpp, line 312]
+Event: 1337.934 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d574c2f8}> (0x00000000d574c2f8) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1337.992 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d5645440}> (0x00000000d5645440) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1339.863 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d56c2f80}> (0x00000000d56c2f80) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1339.917 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d56d0198}> (0x00000000d56d0198) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1348.483 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d57b2ff8}> (0x00000000d57b2ff8) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1348.532 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d56a26f0}> (0x00000000d56a26f0) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1358.279 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d55dcd68}> (0x00000000d55dcd68) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1358.330 Thread 0x000001a47384a640 Exception <a 'sun/nio/fs/WindowsException'{0x00000000d56932f8}> (0x00000000d56932f8) 
+thrown [s\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 1382.500 Thread 0x000001a46d66bb90 Implicit null exception at 0x000001a4203dc3de to 0x000001a4203df428
+Event: 1382.500 Thread 0x000001a46d66bb90 Implicit null exception at 0x000001a4203dc3de to 0x000001a4203df428
+Event: 1382.500 Thread 0x000001a46d66bb90 Implicit null exception at 0x000001a4203dc3de to 0x000001a4203df428
+Event: 1382.501 Thread 0x000001a46d66bb90 Implicit null exception at 0x000001a4208f1cd9 to 0x000001a4208f1d84
+
+ZGC Phase Switch (0 events):
+No events
+
+VM Operations (20 events):
+Event: 1381.470 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure)
+Event: 1381.471 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure) done
+Event: 1381.477 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure)
+Event: 1381.479 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure) done
+Event: 1381.722 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure)
+Event: 1381.724 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure) done
+Event: 1382.025 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure)
+Event: 1382.026 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure) done
+Event: 1382.126 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure)
+Event: 1382.127 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure) done
+Event: 1382.247 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure)
+Event: 1382.248 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure) done
+Event: 1382.503 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure)
+Event: 1382.506 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure) done
+Event: 1382.586 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure)
+Event: 1382.587 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure) done
+Event: 1382.708 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure)
+Event: 1382.709 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure) done
+Event: 1382.989 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure)
+Event: 1382.993 Executing VM operation: ParallelGCFailedAllocation (Allocation Failure) done
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (20 events):
+Event: 1217.555 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a44cc90
+Event: 1217.555 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a45e610
+Event: 1217.555 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a466a90
+Event: 1217.555 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a474990
+Event: 1217.555 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a494690
+Event: 1217.555 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a49e290
+Event: 1217.555 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a4d1b10
+Event: 1217.555 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a4f2a10
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a525290
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a549290
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a55af10
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a560810
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a562590
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a567790
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a56cc10
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a56e090
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a581490
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a591610
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a596e10
+Event: 1217.556 Thread 0x000001a46c1e5490 flushing  nmethod 0x000001a41a70a290
+
+Events (20 events):
+Event: 1037.944 Thread 0x000001a473d479a0 Thread exited: 0x000001a473d479a0
+Event: 1059.111 Thread 0x000001a473849920 Thread added: 0x000001a46ea53b30
+Event: 1098.113 Thread 0x000001a477685e80 Thread exited: 0x000001a477685e80
+Event: 1102.552 Thread 0x000001a475b6fa20 Thread added: 0x000001a46ea50d40
+Event: 1173.230 Thread 0x000001a4146ad540 Thread added: 0x000001a473d46530
+Event: 1173.749 Thread 0x000001a473d46530 Thread exited: 0x000001a473d46530
+Event: 1207.969 Thread 0x000001a4146ad540 Thread added: 0x000001a473d494e0
+Event: 1208.299 Thread 0x000001a473d494e0 Thread exited: 0x000001a473d494e0
+Event: 1209.363 Thread 0x000001a475b6cc30 Thread added: 0x000001a46ea55570
+Event: 1209.364 Thread 0x000001a46ea55570 Thread exited: 0x000001a46ea55570
+Event: 1209.364 Thread 0x000001a475b6cc30 Thread added: 0x000001a46ea55570
+Event: 1209.364 Thread 0x000001a46ea55570 Thread added: 0x000001a46ea52780
+Event: 1209.365 Thread 0x000001a46ea55570 Thread added: 0x000001a46d66fd30
+Event: 1209.365 Thread 0x000001a46d66fd30 Thread exited: 0x000001a46d66fd30
+Event: 1209.365 Thread 0x000001a46ea55570 Thread exited: 0x000001a46ea55570
+Event: 1209.365 Thread 0x000001a46ea52780 Thread exited: 0x000001a46ea52780
+Event: 1261.182 Thread 0x000001a46ea50d40 Thread exited: 0x000001a46ea50d40
+Event: 1261.414 Thread 0x000001a475b6fa20 Thread added: 0x000001a46d66cf40
+Event: 1307.112 Thread 0x000001a4146acea0 Thread added: 0x000001a473d472d0
+Event: 1309.192 Thread 0x000001a473d472d0 Thread exited: 0x000001a473d472d0
+
+
+Dynamic libraries:
+0x00007ff7f7ef0000 - 0x00007ff7f7efe000 	c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\java.exe
+0x00007ffc2b2a0000 - 0x00007ffc2b509000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffc2a860000 - 0x00007ffc2a929000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffc28430000 - 0x00007ffc28823000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffc289a0000 - 0x00007ffc28aeb000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffbba630000 - 0x00007ffbba648000 	c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\jli.dll
+0x00007ffba63c0000 - 0x00007ffba63de000 	c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\VCRUNTIME140.dll
+0x00007ffc2a9e0000 - 0x00007ffc2aba4000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffc27550000 - 0x00007ffc277e3000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.5074_none_3e0d6f78e32fd63f\COMCTL32.dll
+0x00007ffc28e50000 - 0x00007ffc28e77000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffc2af30000 - 0x00007ffc2afd9000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffc2b150000 - 0x00007ffc2b17b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffc28af0000 - 0x00007ffc28c1d000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffc28c20000 - 0x00007ffc28cc3000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffc2ad10000 - 0x00007ffc2ad3f000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffc076a0000 - 0x00007ffc076ac000 	c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\vcruntime140_1.dll
+0x00007ffba6330000 - 0x00007ffba63bd000 	c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\msvcp140.dll
+0x00007ffba2aa0000 - 0x00007ffba3837000 	c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\server\jvm.dll
+0x00007ffc29790000 - 0x00007ffc29844000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffc2b0a0000 - 0x00007ffc2b146000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffc29ad0000 - 0x00007ffc29be8000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffc2a960000 - 0x00007ffc2a9d4000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffc28290000 - 0x00007ffc282ee000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007ffc1c8f0000 - 0x00007ffc1c925000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffc20440000 - 0x00007ffc2044b000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffc28270000 - 0x00007ffc28284000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007ffc268e0000 - 0x00007ffc268fb000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffc071d0000 - 0x00007ffc071da000 	c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\jimage.dll
+0x00007ffc27c00000 - 0x00007ffc27e42000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffc29130000 - 0x00007ffc294ab000 	C:\WINDOWS\System32\combase.dll
+0x00007ffc2b180000 - 0x00007ffc2b257000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffc27af0000 - 0x00007ffc27b2d000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffc28fd0000 - 0x00007ffc29069000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ffc06fd0000 - 0x00007ffc06fdf000 	c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\instrument.dll
+0x00007ffba6310000 - 0x00007ffba632f000 	c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\java.dll
+0x00007ffc2a110000 - 0x00007ffc2a85d000 	C:\WINDOWS\System32\SHELL32.dll
+0x00007ffc28830000 - 0x00007ffc2899c000 	C:\WINDOWS\System32\wintypes.dll
+0x00007ffc25670000 - 0x00007ffc25ec9000 	C:\WINDOWS\SYSTEM32\windows.storage.dll
+0x00007ffc294b0000 - 0x00007ffc295a0000 	C:\WINDOWS\System32\SHCORE.dll
+0x00007ffc29850000 - 0x00007ffc298b2000 	C:\WINDOWS\System32\shlwapi.dll
+0x00007ffc28350000 - 0x00007ffc28379000 	C:\WINDOWS\SYSTEM32\profapi.dll
+0x00007ffba62f0000 - 0x00007ffba6308000 	c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\zip.dll
+0x00007ffc06d60000 - 0x00007ffc06d70000 	C:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\net.dll
+0x00007ffc20fc0000 - 0x00007ffc210df000 	C:\WINDOWS\SYSTEM32\WINHTTP.dll
+0x00007ffc26eb0000 - 0x00007ffc26f1b000 	C:\WINDOWS\system32\mswsock.dll
+0x00007ffba62d0000 - 0x00007ffba62e6000 	C:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\nio.dll
+0x00007ffc04be0000 - 0x00007ffc04bf0000 	c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\verify.dll
+0x00007ffba1ab0000 - 0x00007ffba1af4000 	C:\Users\aarri\AppData\Roaming\Code\User\globalStorage\redhat.java\1.45.0\config_win\org.eclipse.equinox.launcher\org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.1400.v20250801-0854\eclipse_11916.dll
+0x00007ffc298c0000 - 0x00007ffc29a58000 	C:\WINDOWS\System32\ole32.dll
+0x00007ffc27f70000 - 0x00007ffc27f8b000 	C:\WINDOWS\SYSTEM32\CRYPTSP.dll
+0x00007ffc26a00000 - 0x00007ffc26a3b000 	C:\WINDOWS\system32\rsaenh.dll
+0x00007ffc270d0000 - 0x00007ffc270fb000 	C:\WINDOWS\SYSTEM32\USERENV.dll
+0x00007ffc28320000 - 0x00007ffc28346000 	C:\WINDOWS\SYSTEM32\bcrypt.dll
+0x00007ffc27400000 - 0x00007ffc2740c000 	C:\WINDOWS\SYSTEM32\CRYPTBASE.dll
+0x00007ffc26340000 - 0x00007ffc26374000 	C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL
+0x00007ffc2abb0000 - 0x00007ffc2abba000 	C:\WINDOWS\System32\NSI.dll
+0x00007ffc05910000 - 0x00007ffc05959000 	C:\Users\aarri\AppData\Local\Temp\jna-92584457\jna14557549572259279817.dll
+0x00007ffc2a950000 - 0x00007ffc2a958000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ffc20c70000 - 0x00007ffc20c8e000 	C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL
+0x00007ffc20c40000 - 0x00007ffc20c63000 	C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL
+0x00007ffbc24b0000 - 0x00007ffbc24be000 	C:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\sunmscapi.dll
+0x00007ffc28cd0000 - 0x00007ffc28e47000 	C:\WINDOWS\System32\CRYPT32.dll
+0x00007ffc27510000 - 0x00007ffc27540000 	C:\WINDOWS\SYSTEM32\ncrypt.dll
+0x00007ffc274c0000 - 0x00007ffc274ff000 	C:\WINDOWS\SYSTEM32\NTASN1.dll
+0x00007ffc26430000 - 0x00007ffc26556000 	C:\WINDOWS\SYSTEM32\DNSAPI.dll
+0x000000005ad70000 - 0x000000005ad96000 	C:\Program Files\Bonjour\mdnsNSP.dll
+0x00007ffc1a840000 - 0x00007ffc1a84b000 	C:\Windows\System32\rasadhlp.dll
+0x00007ffc20130000 - 0x00007ffc201b6000 	C:\WINDOWS\System32\fwpuclnt.dll
+0x00007ffbc2020000 - 0x00007ffbc2029000 	C:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\extnet.dll
+
+JVMTI agents:
+c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\lombok\lombok-1.18.39-4050.jar path:c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\instrument.dll, loaded, initialized, instrumentlib options:none
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.5074_none_3e0d6f78e32fd63f;c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\jre\21.0.8-win32-x86_64\bin\server;C:\Users\aarri\AppData\Roaming\Code\User\globalStorage\redhat.java\1.45.0\config_win\org.eclipse.equinox.launcher\org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.1400.v20250801-0854;C:\Users\aarri\AppData\Local\Temp\jna-92584457;C:\Program Files\Bonjour
+
+VM Arguments:
+jvm_args: --add-modules=ALL-SYSTEM --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/sun.nio.fs=ALL-UNNAMED -Declipse.application=org.eclipse.jdt.ls.core.id1 -Dosgi.bundles.defaultStartLevel=4 -Declipse.product=org.eclipse.jdt.ls.core.product -Djava.import.generatesMetadataFilesAtProjectRoot=false -DDetectVMInstallationsJob.disabled=true -Dfile.encoding=utf8 -XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx2G -Xms100m -Xlog:disable -javaagent:c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\lombok\lombok-1.18.39-4050.jar -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=c:\Users\aarri\AppData\Roaming\Code\User\workspaceStorage\99496e91c951d8c530cf0bc9e6749414\redhat.java -Daether.dependencyCollector.impl=bf 
+java_command: c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\server\plugins\org.eclipse.equinox.launcher_1.7.0.v20250519-0528.jar -configuration c:\Users\aarri\AppData\Roaming\Code\User\globalStorage\redhat.java\1.45.0\config_win -data c:\Users\aarri\AppData\Roaming\Code\User\workspaceStorage\99496e91c951d8c530cf0bc9e6749414\redhat.java\jdt_ws --pipe=\\.\pipe\lsp-bf4d31ea205f024573d6610ad6e785ad-sock
+java_class_path (initial): c:\Users\aarri\.vscode\extensions\redhat.java-1.45.0-win32-x64\server\plugins\org.eclipse.equinox.launcher_1.7.0.v20250519-0528.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+    uintx AdaptiveSizePolicyWeight                 = 90                                        {product} {command line}
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+    uintx GCTimeRatio                              = 4                                         {product} {command line}
+     bool HeapDumpOnOutOfMemoryError               = true                                   {manageable} {command line}
+    ccstr HeapDumpPath                             = c:\Users\aarri\AppData\Roaming\Code\User\workspaceStorage\99496e91c951d8c530cf0bc9e6749414\redhat.java         {manageable} {command line}
+   size_t InitialHeapSize                          = 104857600                                 {product} {command line}
+   size_t MaxHeapSize                              = 2147483648                                {product} {command line}
+   size_t MaxNewSize                               = 715653120                                 {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 524288                                    {product} {ergonomic}
+   size_t MinHeapSize                              = 104857600                                 {product} {command line}
+   size_t NewSize                                  = 34603008                                  {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5839372                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122909434                              {pd product} {ergonomic}
+   size_t OldSize                                  = 70254592                                  {product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122909434                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 2147483648                             {manageable} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+     bool UseParallelGC                            = true                                      {product} {command line}
+
+Logging:
+Log output configuration:
+ #0: stdout all=off uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Environment Variables:
+PATH=C:\Users\aarri\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\aarri\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Git\cmd;C:\Program Files\nodejs;C:\Users\aarri\AppData\Local\Microsoft\WindowsApps;C:\Users\aarri\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\aarri\AppData\Roaming\npm;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl
+USERNAME=aarri
+SHELL=C:\Program Files\Git\usr\bin\bash.exe
+DISPLAY=needs-to-be-defined
+LC_CTYPE=es_MX.UTF-8
+TERM=xterm
+TMPDIR=C:\Users\aarri\AppData\Local\Temp
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD
+TMP=C:\Users\aarri\AppData\Local\Temp
+TEMP=C:\Users\aarri\AppData\Local\Temp
+
+
+
+
+Periodic native trim disabled
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.5074)
+OS uptime: 3 days 0:05 hours
+
+CPU: total 12 (initial active 12) (12 cores per cpu, 2 threads per core) family 25 model 80 stepping 0 microcode 0xa50000f, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4a, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, rdtscp, rdpid, fsrm, f16c, pku, cet_ss
+Processor Information for the first 12 processors :
+  Max Mhz: 3600, Current Mhz: 3600, Mhz Limit: 3600
+
+Memory: 4k page, system-wide physical 16255M (6710M free)
+TotalPageFile size 25471M (AvailPageFile size 9996M)
+current process WorkingSet (physical memory assigned to process): 1146M, peak: 1773M
+current process commit charge ("private bytes"): 1144M, peak: 1768M
+
+vm_info: OpenJDK 64-Bit Server VM (21.0.8+9-LTS) for windows-amd64 JRE (21.0.8+9-LTS), built on 2025-07-15T00:00:00Z by "admin" with MS VC++ 17.7 (VS2022)
+
+END.
